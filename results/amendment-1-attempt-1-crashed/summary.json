@@ -1,0 +1,15 @@
+{
+  "policies": [
+    "shapley_whittle",
+    "state_shapley_whittle"
+  ],
+  "replicates": 4,
+  "rewards": {
+    "linear": {
+      "cells": 90,
+      "means_match_stored": 90,
+      "replicate0_matches_stored_divergence": 90,
+      "replicate0_never_diverged_cells": 90,
+      "of_those_diverged_on_a_later_replicate": 0,
+      "cells_never_diverged_any_replicate": 90,
+      "of_those_nonzero_mean_difference": 

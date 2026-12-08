@@ -1,0 +1,4822 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the Subset reward, state-conditioned minus pessimistic Shapley-Whittle over 18 seeds: mean +0.0097 normalized reward, 95% interval [+0.0034, +0.0160], half-width 0.0063, 18 of 18 seeds nonzero.",
+   "display_values": [
+    "18",
+    "+0.0097",
+    "+0.0034",
+    "+0.0160",
+    "0.0063",
+    "18 of 18"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The half-width is above the pre-registered precision floor of 0.005, so the sealed rule returns inconclusive.",
+   "display_values": [
+    "0.005"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The first mechanism check replayed replicate 0 only and flagged Max (4 of 6 never-diverged cells with a nonzero difference) and Probability (11 of 14); a recheck over all 4 replicates found that every one of those 15 cells diverges on a later replicate.",
+   "display_values": [
+    "4 of 6",
+    "11 of 14",
+    "4",
+    "15"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Negative control: on the Linear reward the difference is 0.0000 on 18 of 18 seeds and 0 of 90 cells diverged.",
+   "display_values": [
+    "0.0000",
+    "18 of 18",
+    "0 of 90"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Shapley-Whittle minus Linear-Whittle: Subset +0.0471 [+0.0268, +0.0675], Max +0.0254 [+0.0165, +0.0342], Probability +0.0121 [+0.0067, +0.0176]; all above 0, each inconclusive by half-width.",
+   "display_values": [
+    "+0.0471",
+    "+0.0268",
+    "+0.0675",
+    "+0.0254",
+    "+0.0165",
+    "+0.0342",
+    "+0.0121",
+    "+0.0067",
+    "+0.0176"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Probability, state-conditioned minus pessimistic: -0.0070 [-0.0108, -0.0031]; Max: -0.0113 [-0.0171, -0.0055].",
+   "display_values": [
+    "-0.0070",
+    "-0.0108",
+    "-0.0031",
+    "-0.0113",
+    "-0.0171",
+    "-0.0055"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Subset means: pessimistic Shapley-Whittle 1.4082, state-conditioned 1.4179, Linear-Whittle 1.3611, Random 1.0.",
+   "display_values": [
+    "1.4082",
+    "1.4179",
+    "1.3611",
+    "1.0"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A separately written validator passed 53 of 53 checks and rejected 9 of 9 planted corruptions.",
+   "display_values": [
+    "53 of 53",
+    "9 of 9"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun reproduced 4320 of 4320 values with a maximum relative difference of 0.0.",
+   "display_values": [
+    "4320 of 4320",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Setting: N = 10 arms, K = 5, gamma 0.9, T = 50, q = 0.25, 18 seeds by 5 initial states, 90 cells per reward.",
+   "display_values": [
+    "10",
+    "5",
+    "0.9",
+    "50",
+    "0.25",
+    "18",
+    "5",
+    "90"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Over all 4 replicates, 0 never-diverged cells have a nonzero difference on Linear (90 cells), Max (2) and Probability (3), so the mechanism check passes and the sealed verdicts stand.",
+   "display_values": [
+    "4",
+    "0",
+    "90",
+    "2",
+    "3"
+   ]
+  }
+ ],
+ "digits": 4,
+ "policies": [
+  "random",
+  "vanilla",
+  "greedy",
+  "linear_whittle",
+  "shapley_whittle",
+  "state_shapley_whittle"
+ ],
+ "cells": {
+  "subset": [
+   {
+    "seed": 1000,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0104,
+     "greedy": 1.3261,
+     "linear_whittle": 1.1976,
+     "shapley_whittle": 1.3481,
+     "state_shapley_whittle": 1.3544
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1000,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0507,
+     "greedy": 1.4518,
+     "linear_whittle": 1.3326,
+     "shapley_whittle": 1.4733,
+     "state_shapley_whittle": 1.485
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1000,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0283,
+     "greedy": 1.2979,
+     "linear_whittle": 1.2031,
+     "shapley_whittle": 1.3655,
+     "state_shapley_whittle": 1.3622
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1000,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9839,
+     "greedy": 1.3014,
+     "linear_whittle": 1.1783,
+     "shapley_whittle": 1.3165,
+     "state_shapley_whittle": 1.3452
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1000,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9074,
+     "greedy": 1.231,
+     "linear_whittle": 1.1002,
+     "shapley_whittle": 1.3278,
+     "state_shapley_whittle": 1.2928
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1001,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0391,
+     "greedy": 1.3471,
+     "linear_whittle": 1.4737,
+     "shapley_whittle": 1.4877,
+     "state_shapley_whittle": 1.4884
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1001,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0623,
+     "greedy": 1.3663,
+     "linear_whittle": 1.473,
+     "shapley_whittle": 1.4958,
+     "state_shapley_whittle": 1.4887
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1001,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0995,
+     "greedy": 1.4116,
+     "linear_whittle": 1.498,
+     "shapley_whittle": 1.5284,
+     "state_shapley_whittle": 1.526
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1001,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.083,
+     "greedy": 1.4675,
+     "linear_whittle": 1.5563,
+     "shapley_whittle": 1.5573,
+     "state_shapley_whittle": 1.5602
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1001,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0912,
+     "greedy": 1.3436,
+     "linear_whittle": 1.4758,
+     "shapley_whittle": 1.4992,
+     "state_shapley_whittle": 1.4912
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1002,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.4441,
+     "greedy": 1.6455,
+     "linear_whittle": 1.677,
+     "shapley_whittle": 1.7675,
+     "state_shapley_whittle": 1.7005
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1002,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3094,
+     "greedy": 1.4459,
+     "linear_whittle": 1.4491,
+     "shapley_whittle": 1.4906,
+     "state_shapley_whittle": 1.5106
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1002,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3642,
+     "greedy": 1.4891,
+     "linear_whittle": 1.4688,
+     "shapley_whittle": 1.504,
+     "state_shapley_whittle": 1.5146
+    },
+    "first_divergence": 12
+   },
+   {
+    "seed": 1002,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3245,
+     "greedy": 1.4652,
+     "linear_whittle": 1.4441,
+     "shapley_whittle": 1.4932,
+     "state_shapley_whittle": 1.5081
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1002,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2557,
+     "greedy": 1.3866,
+     "linear_whittle": 1.3838,
+     "shapley_whittle": 1.4011,
+     "state_shapley_whittle": 1.4231
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1003,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1496,
+     "greedy": 1.3897,
+     "linear_whittle": 1.4092,
+     "shapley_whittle": 1.4395,
+     "state_shapley_whittle": 1.4436
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1003,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0972,
+     "greedy": 1.3168,
+     "linear_whittle": 1.3252,
+     "shapley_whittle": 1.3815,
+     "state_shapley_whittle": 1.391
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1003,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1246,
+     "greedy": 1.3918,
+     "linear_whittle": 1.4114,
+     "shapley_whittle": 1.4412,
+     "state_shapley_whittle": 1.4602
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1003,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.167,
+     "greedy": 1.415,
+     "linear_whittle": 1.4318,
+     "shapley_whittle": 1.5044,
+     "state_shapley_whittle": 1.5201
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1003,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0497,
+     "greedy": 1.3785,
+     "linear_whittle": 1.3898,
+     "shapley_whittle": 1.4469,
+     "state_shapley_whittle": 1.4553
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2044,
+     "greedy": 1.3576,
+     "linear_whittle": 1.3478,
+     "shapley_whittle": 1.4146,
+     "state_shapley_whittle": 1.42
+    },
+    "first_divergence": 9
+   },
+   {
+    "seed": 1004,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1493,
+     "greedy": 1.3068,
+     "linear_whittle": 1.2798,
+     "shapley_whittle": 1.3142,
+     "state_shapley_whittle": 1.318
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1004,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.072,
+     "greedy": 1.2891,
+     "linear_whittle": 1.2811,
+     "shapley_whittle": 1.3418,
+     "state_shapley_whittle": 1.3348
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0769,
+     "greedy": 1.3926,
+     "linear_whittle": 1.3975,
+     "shapley_whittle": 1.4748,
+     "state_shapley_whittle": 1.4614
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0799,
+     "greedy": 1.2829,
+     "linear_whittle": 1.255,
+     "shapley_whittle": 1.3288,
+     "state_shapley_whittle": 1.3006
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1005,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0796,
+     "greedy": 1.2229,
+     "linear_whittle": 1.2009,
+     "shapley_whittle": 1.2321,
+     "state_shapley_whittle": 1.2602
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1005,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0191,
+     "greedy": 1.1941,
+     "linear_whittle": 1.168,
+     "shapley_whittle": 1.2065,
+     "state_shapley_whittle": 1.233
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0708,
+     "greedy": 1.2568,
+     "linear_whittle": 1.221,
+     "shapley_whittle": 1.2643,
+     "state_shapley_whittle": 1.3069
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0181,
+     "greedy": 1.2331,
+     "linear_whittle": 1.1835,
+     "shapley_whittle": 1.232,
+     "state_shapley_whittle": 1.282
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9745,
+     "greedy": 1.2532,
+     "linear_whittle": 1.2702,
+     "shapley_whittle": 1.3131,
+     "state_shapley_whittle": 1.3316
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0344,
+     "greedy": 1.4334,
+     "linear_whittle": 1.4271,
+     "shapley_whittle": 1.4824,
+     "state_shapley_whittle": 1.4783
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0208,
+     "greedy": 1.3703,
+     "linear_whittle": 1.3479,
+     "shapley_whittle": 1.4253,
+     "state_shapley_whittle": 1.4256
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1006,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1582,
+     "greedy": 1.4102,
+     "linear_whittle": 1.3984,
+     "shapley_whittle": 1.4374,
+     "state_shapley_whittle": 1.4421
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1006,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0594,
+     "greedy": 1.4032,
+     "linear_whittle": 1.3935,
+     "shapley_whittle": 1.4272,
+     "state_shapley_whittle": 1.461
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0642,
+     "greedy": 1.3398,
+     "linear_whittle": 1.3402,
+     "shapley_whittle": 1.3987,
+     "state_shapley_whittle": 1.4043
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1007,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8791,
+     "greedy": 1.2648,
+     "linear_whittle": 1.3072,
+     "shapley_whittle": 1.3651,
+     "state_shapley_whittle": 1.3756
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8244,
+     "greedy": 1.4102,
+     "linear_whittle": 1.4483,
+     "shapley_whittle": 1.4899,
+     "state_shapley_whittle": 1.4779
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1007,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8478,
+     "greedy": 1.2514,
+     "linear_whittle": 1.2805,
+     "shapley_whittle": 1.2982,
+     "state_shapley_whittle": 1.3017
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1007,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8106,
+     "greedy": 1.2481,
+     "linear_whittle": 1.3308,
+     "shapley_whittle": 1.3735,
+     "state_shapley_whittle": 1.3709
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1007,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8447,
+     "greedy": 1.3074,
+     "linear_whittle": 1.3544,
+     "shapley_whittle": 1.4017,
+     "state_shapley_whittle": 1.3864
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1008,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0268,
+     "greedy": 1.4121,
+     "linear_whittle": 1.4624,
+     "shapley_whittle": 1.4799,
+     "state_shapley_whittle": 1.4819
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1008,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1562,
+     "greedy": 1.4439,
+     "linear_whittle": 1.5182,
+     "shapley_whittle": 1.5274,
+     "state_shapley_whittle": 1.5372
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1008,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1977,
+     "greedy": 1.5488,
+     "linear_whittle": 1.6101,
+     "shapley_whittle": 1.6211,
+     "state_shapley_whittle": 1.6218
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1008,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1274,
+     "greedy": 1.3697,
+     "linear_whittle": 1.4427,
+     "shapley_whittle": 1.4735,
+     "state_shapley_whittle": 1.4759
+    },
+    "first_divergence": 16
+   },
+   {
+    "seed": 1008,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.068,
+     "greedy": 1.3338,
+     "linear_whittle": 1.4013,
+     "shapley_whittle": 1.4035,
+     "state_shapley_whittle": 1.4033
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1009,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1159,
+     "greedy": 1.266,
+     "linear_whittle": 1.3135,
+     "shapley_whittle": 1.3818,
+     "state_shapley_whittle": 1.3687
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1009,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2208,
+     "greedy": 1.4811,
+     "linear_whittle": 1.5028,
+     "shapley_whittle": 1.5473,
+     "state_shapley_whittle": 1.5493
+    },
+    "first_divergence": 14
+   },
+   {
+    "seed": 1009,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3063,
+     "greedy": 1.4812,
+     "linear_whittle": 1.5124,
+     "shapley_whittle": 1.573,
+     "state_shapley_whittle": 1.5799
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1009,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.143,
+     "greedy": 1.2957,
+     "linear_whittle": 1.3081,
+     "shapley_whittle": 1.4116,
+     "state_shapley_whittle": 1.4119
+    },
+    "first_divergence": 12
+   },
+   {
+    "seed": 1009,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.103,
+     "greedy": 1.3566,
+     "linear_whittle": 1.4097,
+     "shapley_whittle": 1.4199,
+     "state_shapley_whittle": 1.4573
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1010,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0442,
+     "greedy": 1.4093,
+     "linear_whittle": 1.406,
+     "shapley_whittle": 1.4017,
+     "state_shapley_whittle": 1.4247
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1010,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0429,
+     "greedy": 1.3619,
+     "linear_whittle": 1.3896,
+     "shapley_whittle": 1.3805,
+     "state_shapley_whittle": 1.4178
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1010,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9891,
+     "greedy": 1.4015,
+     "linear_whittle": 1.3965,
+     "shapley_whittle": 1.3952,
+     "state_shapley_whittle": 1.4199
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1010,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0437,
+     "greedy": 1.4279,
+     "linear_whittle": 1.4132,
+     "shapley_whittle": 1.4184,
+     "state_shapley_whittle": 1.4454
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1010,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9797,
+     "greedy": 1.3792,
+     "linear_whittle": 1.3228,
+     "shapley_whittle": 1.3466,
+     "state_shapley_whittle": 1.3687
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1241,
+     "greedy": 1.4614,
+     "linear_whittle": 1.4902,
+     "shapley_whittle": 1.5037,
+     "state_shapley_whittle": 1.5083
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1011,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2699,
+     "greedy": 1.517,
+     "linear_whittle": 1.6701,
+     "shapley_whittle": 1.7069,
+     "state_shapley_whittle": 1.7008
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2992,
+     "greedy": 1.5067,
+     "linear_whittle": 1.5602,
+     "shapley_whittle": 1.607,
+     "state_shapley_whittle": 1.5983
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1011,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0966,
+     "greedy": 1.4897,
+     "linear_whittle": 1.5001,
+     "shapley_whittle": 1.5153,
+     "state_shapley_whittle": 1.5361
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1324,
+     "greedy": 1.3572,
+     "linear_whittle": 1.4055,
+     "shapley_whittle": 1.4327,
+     "state_shapley_whittle": 1.4431
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1012,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0339,
+     "greedy": 1.3716,
+     "linear_whittle": 1.3986,
+     "shapley_whittle": 1.3972,
+     "state_shapley_whittle": 1.4072
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1012,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1386,
+     "greedy": 1.386,
+     "linear_whittle": 1.4254,
+     "shapley_whittle": 1.4377,
+     "state_shapley_whittle": 1.4459
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1012,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0114,
+     "greedy": 1.3411,
+     "linear_whittle": 1.3755,
+     "shapley_whittle": 1.3757,
+     "state_shapley_whittle": 1.4005
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1012,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1031,
+     "greedy": 1.3859,
+     "linear_whittle": 1.3966,
+     "shapley_whittle": 1.4009,
+     "state_shapley_whittle": 1.4308
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1012,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0518,
+     "greedy": 1.3819,
+     "linear_whittle": 1.3868,
+     "shapley_whittle": 1.3939,
+     "state_shapley_whittle": 1.4253
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8832,
+     "greedy": 1.1851,
+     "linear_whittle": 1.1883,
+     "shapley_whittle": 1.2075,
+     "state_shapley_whittle": 1.2183
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8602,
+     "greedy": 1.1354,
+     "linear_whittle": 1.1305,
+     "shapley_whittle": 1.213,
+     "state_shapley_whittle": 1.2339
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8683,
+     "greedy": 1.2706,
+     "linear_whittle": 1.2526,
+     "shapley_whittle": 1.2735,
+     "state_shapley_whittle": 1.3024
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8922,
+     "greedy": 1.1513,
+     "linear_whittle": 1.1631,
+     "shapley_whittle": 1.188,
+     "state_shapley_whittle": 1.2277
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8092,
+     "greedy": 1.1968,
+     "linear_whittle": 1.1796,
+     "shapley_whittle": 1.215,
+     "state_shapley_whittle": 1.2353
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1014,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1262,
+     "greedy": 1.5489,
+     "linear_whittle": 1.4913,
+     "shapley_whittle": 1.5592,
+     "state_shapley_whittle": 1.5758
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1014,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0464,
+     "greedy": 1.3227,
+     "linear_whittle": 1.2667,
+     "shapley_whittle": 1.3655,
+     "state_shapley_whittle": 1.3855
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1014,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9684,
+     "greedy": 1.2904,
+     "linear_whittle": 1.2533,
+     "shapley_whittle": 1.2899,
+     "state_shapley_whittle": 1.3147
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1014,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0311,
+     "greedy": 1.4205,
+     "linear_whittle": 1.3807,
+     "shapley_whittle": 1.4304,
+     "state_shapley_whittle": 1.4436
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1014,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0426,
+     "greedy": 1.3011,
+     "linear_whittle": 1.2551,
+     "shapley_whittle": 1.327,
+     "state_shapley_whittle": 1.3398
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1015,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9067,
+     "greedy": 1.1663,
+     "linear_whittle": 1.2295,
+     "shapley_whittle": 1.307,
+     "state_shapley_whittle": 1.3119
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1015,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9476,
+     "greedy": 1.168,
+     "linear_whittle": 1.1623,
+     "shapley_whittle": 1.2465,
+     "state_shapley_whittle": 1.255
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1015,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9609,
+     "greedy": 1.1375,
+     "linear_whittle": 1.121,
+     "shapley_whittle": 1.2895,
+     "state_shapley_whittle": 1.3173
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1015,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9737,
+     "greedy": 1.1696,
+     "linear_whittle": 1.1434,
+     "shapley_whittle": 1.3185,
+     "state_shapley_whittle": 1.303
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1015,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9601,
+     "greedy": 1.2446,
+     "linear_whittle": 1.2479,
+     "shapley_whittle": 1.3559,
+     "state_shapley_whittle": 1.3734
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1016,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1036,
+     "greedy": 1.3276,
+     "linear_whittle": 1.3374,
+     "shapley_whittle": 1.3845,
+     "state_shapley_whittle": 1.3811
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1016,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0823,
+     "greedy": 1.2739,
+     "linear_whittle": 1.3285,
+     "shapley_whittle": 1.3513,
+     "state_shapley_whittle": 1.3595
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1016,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1702,
+     "greedy": 1.3088,
+     "linear_whittle": 1.3042,
+     "shapley_whittle": 1.3515,
+     "state_shapley_whittle": 1.3719
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1016,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1452,
+     "greedy": 1.4103,
+     "linear_whittle": 1.4492,
+     "shapley_whittle": 1.4612,
+     "state_shapley_whittle": 1.4709
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1016,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1017,
+     "greedy": 1.3199,
+     "linear_whittle": 1.3134,
+     "shapley_whittle": 1.3832,
+     "state_shapley_whittle": 1.3182
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1017,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0882,
+     "greedy": 1.3961,
+     "linear_whittle": 1.4407,
+     "shapley_whittle": 1.4403,
+     "state_shapley_whittle": 1.4554
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1017,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1051,
+     "greedy": 1.2989,
+     "linear_whittle": 1.349,
+     "shapley_whittle": 1.3718,
+     "state_shapley_whittle": 1.3915
+    },
+    "first_divergence": 14
+   },
+   {
+    "seed": 1017,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1446,
+     "greedy": 1.308,
+     "linear_whittle": 1.3789,
+     "shapley_whittle": 1.3615,
+     "state_shapley_whittle": 1.404
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1017,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1559,
+     "greedy": 1.3543,
+     "linear_whittle": 1.4054,
+     "shapley_whittle": 1.4222,
+     "state_shapley_whittle": 1.4505
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1017,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2806,
+     "greedy": 1.4895,
+     "linear_whittle": 1.593,
+     "shapley_whittle": 1.5796,
+     "state_shapley_whittle": 1.6184
+    },
+    "first_divergence": 2
+   }
+  ],
+  "max": [
+   {
+    "seed": 1000,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1427,
+     "greedy": 1.0097,
+     "linear_whittle": 1.078,
+     "shapley_whittle": 1.0938,
+     "state_shapley_whittle": 1.0947
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1000,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2568,
+     "greedy": 1.0409,
+     "linear_whittle": 1.1901,
+     "shapley_whittle": 1.2309,
+     "state_shapley_whittle": 1.2114
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1000,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2062,
+     "greedy": 1.0753,
+     "linear_whittle": 1.1105,
+     "shapley_whittle": 1.1526,
+     "state_shapley_whittle": 1.1508
+    },
+    "first_divergence": 23
+   },
+   {
+    "seed": 1000,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1864,
+     "greedy": 1.0423,
+     "linear_whittle": 1.1092,
+     "shapley_whittle": 1.1245,
+     "state_shapley_whittle": 1.1219
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1000,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.154,
+     "greedy": 1.0587,
+     "linear_whittle": 1.0864,
+     "shapley_whittle": 1.1471,
+     "state_shapley_whittle": 1.1385
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1001,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9787,
+     "greedy": 1.0141,
+     "linear_whittle": 1.0761,
+     "shapley_whittle": 1.0951,
+     "state_shapley_whittle": 1.0933
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1001,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0471,
+     "greedy": 1.0764,
+     "linear_whittle": 1.1279,
+     "shapley_whittle": 1.1691,
+     "state_shapley_whittle": 1.1636
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1001,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0665,
+     "greedy": 1.142,
+     "linear_whittle": 1.2005,
+     "shapley_whittle": 1.2363,
+     "state_shapley_whittle": 1.2218
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1001,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0625,
+     "greedy": 1.1139,
+     "linear_whittle": 1.1664,
+     "shapley_whittle": 1.2189,
+     "state_shapley_whittle": 1.2101
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1001,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0366,
+     "greedy": 1.0703,
+     "linear_whittle": 1.1485,
+     "shapley_whittle": 1.1879,
+     "state_shapley_whittle": 1.1763
+    },
+    "first_divergence": 8
+   },
+   {
+    "seed": 1002,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0904,
+     "greedy": 1.2137,
+     "linear_whittle": 1.2624,
+     "shapley_whittle": 1.2721,
+     "state_shapley_whittle": 1.2658
+    },
+    "first_divergence": 8
+   },
+   {
+    "seed": 1002,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1176,
+     "greedy": 1.1118,
+     "linear_whittle": 1.1284,
+     "shapley_whittle": 1.1276,
+     "state_shapley_whittle": 1.1264
+    },
+    "first_divergence": 29
+   },
+   {
+    "seed": 1002,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0698,
+     "greedy": 1.1075,
+     "linear_whittle": 1.121,
+     "shapley_whittle": 1.1207,
+     "state_shapley_whittle": 1.12
+    },
+    "first_divergence": 15
+   },
+   {
+    "seed": 1002,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0394,
+     "greedy": 1.0923,
+     "linear_whittle": 1.1026,
+     "shapley_whittle": 1.1248,
+     "state_shapley_whittle": 1.1137
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1002,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1011,
+     "greedy": 1.0992,
+     "linear_whittle": 1.1015,
+     "shapley_whittle": 1.1033,
+     "state_shapley_whittle": 1.1031
+    },
+    "first_divergence": 33
+   },
+   {
+    "seed": 1003,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1562,
+     "greedy": 1.1285,
+     "linear_whittle": 1.1956,
+     "shapley_whittle": 1.2015,
+     "state_shapley_whittle": 1.2001
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1003,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0382,
+     "greedy": 1.1114,
+     "linear_whittle": 1.1729,
+     "shapley_whittle": 1.1779,
+     "state_shapley_whittle": 1.175
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1003,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1674,
+     "greedy": 1.1396,
+     "linear_whittle": 1.1818,
+     "shapley_whittle": 1.1902,
+     "state_shapley_whittle": 1.1946
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1003,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1133,
+     "greedy": 1.1195,
+     "linear_whittle": 1.1556,
+     "shapley_whittle": 1.1584,
+     "state_shapley_whittle": 1.1586
+    },
+    "first_divergence": 17
+   },
+   {
+    "seed": 1003,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0415,
+     "greedy": 1.1169,
+     "linear_whittle": 1.1707,
+     "shapley_whittle": 1.1693,
+     "state_shapley_whittle": 1.1709
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9948,
+     "greedy": 1.0014,
+     "linear_whittle": 0.9987,
+     "shapley_whittle": 1.0347,
+     "state_shapley_whittle": 0.9987
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0135,
+     "greedy": 0.9789,
+     "linear_whittle": 0.9867,
+     "shapley_whittle": 1.0244,
+     "state_shapley_whittle": 0.9905
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9473,
+     "greedy": 0.9863,
+     "linear_whittle": 1.0104,
+     "shapley_whittle": 1.0468,
+     "state_shapley_whittle": 1.0219
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1004,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9473,
+     "greedy": 1.0027,
+     "linear_whittle": 1.0433,
+     "shapley_whittle": 1.0704,
+     "state_shapley_whittle": 1.0469
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9614,
+     "greedy": 0.9588,
+     "linear_whittle": 0.9644,
+     "shapley_whittle": 1.015,
+     "state_shapley_whittle": 0.9664
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2244,
+     "greedy": 1.0892,
+     "linear_whittle": 1.1522,
+     "shapley_whittle": 1.2108,
+     "state_shapley_whittle": 1.1934
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1819,
+     "greedy": 1.0925,
+     "linear_whittle": 1.1297,
+     "shapley_whittle": 1.1956,
+     "state_shapley_whittle": 1.1935
+    },
+    "first_divergence": 8
+   },
+   {
+    "seed": 1005,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1874,
+     "greedy": 1.0408,
+     "linear_whittle": 1.1121,
+     "shapley_whittle": 1.1605,
+     "state_shapley_whittle": 1.1595
+    },
+    "first_divergence": 24
+   },
+   {
+    "seed": 1005,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1663,
+     "greedy": 1.1028,
+     "linear_whittle": 1.146,
+     "shapley_whittle": 1.175,
+     "state_shapley_whittle": 1.1782
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1102,
+     "greedy": 1.0476,
+     "linear_whittle": 1.1291,
+     "shapley_whittle": 1.1805,
+     "state_shapley_whittle": 1.1676
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1582,
+     "greedy": 1.0806,
+     "linear_whittle": 1.1162,
+     "shapley_whittle": 1.1433,
+     "state_shapley_whittle": 1.1323
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1006,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1448,
+     "greedy": 1.0773,
+     "linear_whittle": 1.1427,
+     "shapley_whittle": 1.1633,
+     "state_shapley_whittle": 1.1605
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2548,
+     "greedy": 1.1258,
+     "linear_whittle": 1.1566,
+     "shapley_whittle": 1.1948,
+     "state_shapley_whittle": 1.179
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1532,
+     "greedy": 1.0634,
+     "linear_whittle": 1.0943,
+     "shapley_whittle": 1.1202,
+     "state_shapley_whittle": 1.1076
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1006,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1845,
+     "greedy": 1.0458,
+     "linear_whittle": 1.0821,
+     "shapley_whittle": 1.1277,
+     "state_shapley_whittle": 1.1064
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0702,
+     "greedy": 1.1728,
+     "linear_whittle": 1.2258,
+     "shapley_whittle": 1.2517,
+     "state_shapley_whittle": 1.2491
+    },
+    "first_divergence": 7
+   },
+   {
+    "seed": 1007,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9788,
+     "greedy": 1.1122,
+     "linear_whittle": 1.1161,
+     "shapley_whittle": 1.1801,
+     "state_shapley_whittle": 1.1601
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0195,
+     "greedy": 1.0676,
+     "linear_whittle": 1.1127,
+     "shapley_whittle": 1.147,
+     "state_shapley_whittle": 1.1399
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9984,
+     "greedy": 1.0545,
+     "linear_whittle": 1.1382,
+     "shapley_whittle": 1.178,
+     "state_shapley_whittle": 1.1739
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9963,
+     "greedy": 1.1223,
+     "linear_whittle": 1.1305,
+     "shapley_whittle": 1.1685,
+     "state_shapley_whittle": 1.1658
+    },
+    "first_divergence": 7
+   },
+   {
+    "seed": 1008,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1907,
+     "greedy": 1.2373,
+     "linear_whittle": 1.2586,
+     "shapley_whittle": 1.2931,
+     "state_shapley_whittle": 1.2747
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1008,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3683,
+     "greedy": 1.2823,
+     "linear_whittle": 1.2771,
+     "shapley_whittle": 1.3484,
+     "state_shapley_whittle": 1.2887
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1008,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.4081,
+     "greedy": 1.311,
+     "linear_whittle": 1.3296,
+     "shapley_whittle": 1.3961,
+     "state_shapley_whittle": 1.3545
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1008,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.4384,
+     "greedy": 1.3141,
+     "linear_whittle": 1.3436,
+     "shapley_whittle": 1.4034,
+     "state_shapley_whittle": 1.3524
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1008,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2691,
+     "greedy": 1.1753,
+     "linear_whittle": 1.1863,
+     "shapley_whittle": 1.2449,
+     "state_shapley_whittle": 1.2112
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1009,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0955,
+     "greedy": 1.0294,
+     "linear_whittle": 1.0498,
+     "shapley_whittle": 1.0667,
+     "state_shapley_whittle": 1.0521
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1009,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1042,
+     "greedy": 1.0495,
+     "linear_whittle": 1.083,
+     "shapley_whittle": 1.0876,
+     "state_shapley_whittle": 1.0841
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1009,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1472,
+     "greedy": 1.1194,
+     "linear_whittle": 1.1465,
+     "shapley_whittle": 1.1468,
+     "state_shapley_whittle": 1.1454
+    },
+    "first_divergence": 21
+   },
+   {
+    "seed": 1009,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0575,
+     "greedy": 1.0302,
+     "linear_whittle": 1.0373,
+     "shapley_whittle": 1.0369,
+     "state_shapley_whittle": 1.035
+    },
+    "first_divergence": 15
+   },
+   {
+    "seed": 1009,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0947,
+     "greedy": 1.0262,
+     "linear_whittle": 1.0435,
+     "shapley_whittle": 1.0513,
+     "state_shapley_whittle": 1.0482
+    },
+    "first_divergence": 23
+   },
+   {
+    "seed": 1010,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0052,
+     "greedy": 1.0653,
+     "linear_whittle": 1.067,
+     "shapley_whittle": 1.0874,
+     "state_shapley_whittle": 1.0796
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1010,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9689,
+     "greedy": 1.0514,
+     "linear_whittle": 1.0427,
+     "shapley_whittle": 1.057,
+     "state_shapley_whittle": 1.0581
+    },
+    "first_divergence": 32
+   },
+   {
+    "seed": 1010,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9678,
+     "greedy": 1.0527,
+     "linear_whittle": 1.0575,
+     "shapley_whittle": 1.0671,
+     "state_shapley_whittle": 1.0679
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9632,
+     "greedy": 1.0381,
+     "linear_whittle": 1.0426,
+     "shapley_whittle": 1.0546,
+     "state_shapley_whittle": 1.0557
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1010,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9453,
+     "greedy": 1.0156,
+     "linear_whittle": 1.007,
+     "shapley_whittle": 1.0245,
+     "state_shapley_whittle": 1.0245
+    },
+    "first_divergence": 22
+   },
+   {
+    "seed": 1011,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.973,
+     "greedy": 1.1061,
+     "linear_whittle": 1.1385,
+     "shapley_whittle": 1.1549,
+     "state_shapley_whittle": 1.1408
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1011,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0789,
+     "greedy": 1.072,
+     "linear_whittle": 1.2179,
+     "shapley_whittle": 1.2603,
+     "state_shapley_whittle": 1.2448
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0423,
+     "greedy": 1.1393,
+     "linear_whittle": 1.1813,
+     "shapley_whittle": 1.2016,
+     "state_shapley_whittle": 1.1977
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1011,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9377,
+     "greedy": 1.0797,
+     "linear_whittle": 1.1683,
+     "shapley_whittle": 1.1942,
+     "state_shapley_whittle": 1.1814
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9719,
+     "greedy": 1.0892,
+     "linear_whittle": 1.1152,
+     "shapley_whittle": 1.1243,
+     "state_shapley_whittle": 1.1143
+    },
+    "first_divergence": 10
+   },
+   {
+    "seed": 1012,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1094,
+     "greedy": 1.1462,
+     "linear_whittle": 1.1854,
+     "shapley_whittle": 1.2428,
+     "state_shapley_whittle": 1.1923
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1012,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1332,
+     "greedy": 1.089,
+     "linear_whittle": 1.0952,
+     "shapley_whittle": 1.1414,
+     "state_shapley_whittle": 1.115
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1012,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.107,
+     "greedy": 1.1318,
+     "linear_whittle": 1.1478,
+     "shapley_whittle": 1.1862,
+     "state_shapley_whittle": 1.1653
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1012,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1481,
+     "greedy": 1.1023,
+     "linear_whittle": 1.1364,
+     "shapley_whittle": 1.1721,
+     "state_shapley_whittle": 1.1449
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1012,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1134,
+     "greedy": 1.1076,
+     "linear_whittle": 1.1529,
+     "shapley_whittle": 1.1821,
+     "state_shapley_whittle": 1.1648
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1013,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1149,
+     "greedy": 0.9513,
+     "linear_whittle": 1.0417,
+     "shapley_whittle": 1.0642,
+     "state_shapley_whittle": 1.0581
+    },
+    "first_divergence": 9
+   },
+   {
+    "seed": 1013,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0597,
+     "greedy": 1.0026,
+     "linear_whittle": 1.0181,
+     "shapley_whittle": 1.0619,
+     "state_shapley_whittle": 1.0456
+    },
+    "first_divergence": 15
+   },
+   {
+    "seed": 1013,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1342,
+     "greedy": 1.0519,
+     "linear_whittle": 1.0643,
+     "shapley_whittle": 1.1052,
+     "state_shapley_whittle": 1.0899
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1013,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0828,
+     "greedy": 1.0127,
+     "linear_whittle": 1.0219,
+     "shapley_whittle": 1.0607,
+     "state_shapley_whittle": 1.0423
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0435,
+     "greedy": 1.0051,
+     "linear_whittle": 1.0191,
+     "shapley_whittle": 1.0551,
+     "state_shapley_whittle": 1.0447
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1014,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2397,
+     "greedy": 1.1732,
+     "linear_whittle": 1.2051,
+     "shapley_whittle": 1.2214,
+     "state_shapley_whittle": 1.22
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1014,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1309,
+     "greedy": 1.0837,
+     "linear_whittle": 1.1095,
+     "shapley_whittle": 1.1314,
+     "state_shapley_whittle": 1.1151
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1014,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1801,
+     "greedy": 1.0578,
+     "linear_whittle": 1.1303,
+     "shapley_whittle": 1.165,
+     "state_shapley_whittle": 1.1387
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1014,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1436,
+     "greedy": 1.1018,
+     "linear_whittle": 1.1682,
+     "shapley_whittle": 1.1864,
+     "state_shapley_whittle": 1.1728
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1014,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1145,
+     "greedy": 1.0482,
+     "linear_whittle": 1.0854,
+     "shapley_whittle": 1.0889,
+     "state_shapley_whittle": 1.0817
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1015,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0332,
+     "greedy": 1.0049,
+     "linear_whittle": 1.0696,
+     "shapley_whittle": 1.0803,
+     "state_shapley_whittle": 1.0692
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1015,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1159,
+     "greedy": 1.0493,
+     "linear_whittle": 1.0711,
+     "shapley_whittle": 1.0821,
+     "state_shapley_whittle": 1.0709
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1015,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0409,
+     "greedy": 0.9784,
+     "linear_whittle": 0.9891,
+     "shapley_whittle": 1.012,
+     "state_shapley_whittle": 0.9893
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1015,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0979,
+     "greedy": 0.9788,
+     "linear_whittle": 1.0298,
+     "shapley_whittle": 1.035,
+     "state_shapley_whittle": 1.0302
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1015,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.056,
+     "greedy": 1.0116,
+     "linear_whittle": 1.0336,
+     "shapley_whittle": 1.0386,
+     "state_shapley_whittle": 1.0335
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1016,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1937,
+     "greedy": 1.098,
+     "linear_whittle": 1.1196,
+     "shapley_whittle": 1.123,
+     "state_shapley_whittle": 1.1217
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1016,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0777,
+     "greedy": 1.0669,
+     "linear_whittle": 1.1032,
+     "shapley_whittle": 1.1057,
+     "state_shapley_whittle": 1.1031
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1016,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1453,
+     "greedy": 1.0643,
+     "linear_whittle": 1.0729,
+     "shapley_whittle": 1.0731,
+     "state_shapley_whittle": 1.0729
+    },
+    "first_divergence": 15
+   },
+   {
+    "seed": 1016,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.175,
+     "greedy": 1.0674,
+     "linear_whittle": 1.1151,
+     "shapley_whittle": 1.1105,
+     "state_shapley_whittle": 1.1169
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1016,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2389,
+     "greedy": 1.1058,
+     "linear_whittle": 1.1611,
+     "shapley_whittle": 1.1628,
+     "state_shapley_whittle": 1.1611
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1017,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0374,
+     "greedy": 1.0381,
+     "linear_whittle": 1.075,
+     "shapley_whittle": 1.0759,
+     "state_shapley_whittle": 1.0759
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0601,
+     "greedy": 1.0272,
+     "linear_whittle": 1.0579,
+     "shapley_whittle": 1.0579,
+     "state_shapley_whittle": 1.0576
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0388,
+     "greedy": 0.998,
+     "linear_whittle": 1.0095,
+     "shapley_whittle": 1.012,
+     "state_shapley_whittle": 1.0116
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0788,
+     "greedy": 1.0176,
+     "linear_whittle": 1.0614,
+     "shapley_whittle": 1.064,
+     "state_shapley_whittle": 1.064
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0498,
+     "greedy": 1.0577,
+     "linear_whittle": 1.0846,
+     "shapley_whittle": 1.0962,
+     "state_shapley_whittle": 1.0892
+    },
+    "first_divergence": 0
+   }
+  ],
+  "probability": [
+   {
+    "seed": 1000,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1194,
+     "greedy": 1.0483,
+     "linear_whittle": 1.0893,
+     "shapley_whittle": 1.0945,
+     "state_shapley_whittle": 1.0949
+    },
+    "first_divergence": 9
+   },
+   {
+    "seed": 1000,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2052,
+     "greedy": 1.1183,
+     "linear_whittle": 1.1991,
+     "shapley_whittle": 1.2077,
+     "state_shapley_whittle": 1.2037
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1000,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1712,
+     "greedy": 1.0771,
+     "linear_whittle": 1.1014,
+     "shapley_whittle": 1.1368,
+     "state_shapley_whittle": 1.1269
+    },
+    "first_divergence": 10
+   },
+   {
+    "seed": 1000,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.142,
+     "greedy": 1.0605,
+     "linear_whittle": 1.0963,
+     "shapley_whittle": 1.1079,
+     "state_shapley_whittle": 1.1089
+    },
+    "first_divergence": 8
+   },
+   {
+    "seed": 1000,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0822,
+     "greedy": 1.0464,
+     "linear_whittle": 1.0706,
+     "shapley_whittle": 1.1184,
+     "state_shapley_whittle": 1.0937
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1001,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.036,
+     "greedy": 1.0393,
+     "linear_whittle": 1.1021,
+     "shapley_whittle": 1.1172,
+     "state_shapley_whittle": 1.1063
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1001,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1119,
+     "greedy": 1.0971,
+     "linear_whittle": 1.1524,
+     "shapley_whittle": 1.1776,
+     "state_shapley_whittle": 1.165
+    },
+    "first_divergence": 12
+   },
+   {
+    "seed": 1001,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1236,
+     "greedy": 1.1488,
+     "linear_whittle": 1.2087,
+     "shapley_whittle": 1.2303,
+     "state_shapley_whittle": 1.2166
+    },
+    "first_divergence": 17
+   },
+   {
+    "seed": 1001,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1327,
+     "greedy": 1.1379,
+     "linear_whittle": 1.1948,
+     "shapley_whittle": 1.2354,
+     "state_shapley_whittle": 1.2177
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1001,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1135,
+     "greedy": 1.1011,
+     "linear_whittle": 1.1754,
+     "shapley_whittle": 1.2013,
+     "state_shapley_whittle": 1.1819
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1002,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1696,
+     "greedy": 1.2704,
+     "linear_whittle": 1.3282,
+     "shapley_whittle": 1.3283,
+     "state_shapley_whittle": 1.3282
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1002,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1645,
+     "greedy": 1.1559,
+     "linear_whittle": 1.1711,
+     "shapley_whittle": 1.1701,
+     "state_shapley_whittle": 1.1712
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1002,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1533,
+     "greedy": 1.147,
+     "linear_whittle": 1.1588,
+     "shapley_whittle": 1.1582,
+     "state_shapley_whittle": 1.1588
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1002,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1046,
+     "greedy": 1.1399,
+     "linear_whittle": 1.1528,
+     "shapley_whittle": 1.158,
+     "state_shapley_whittle": 1.1528
+    },
+    "first_divergence": 10
+   },
+   {
+    "seed": 1002,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1186,
+     "greedy": 1.1287,
+     "linear_whittle": 1.1317,
+     "shapley_whittle": 1.1309,
+     "state_shapley_whittle": 1.1317
+    },
+    "first_divergence": 33
+   },
+   {
+    "seed": 1003,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1582,
+     "greedy": 1.1602,
+     "linear_whittle": 1.18,
+     "shapley_whittle": 1.1842,
+     "state_shapley_whittle": 1.1842
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1003,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0751,
+     "greedy": 1.0967,
+     "linear_whittle": 1.1335,
+     "shapley_whittle": 1.1379,
+     "state_shapley_whittle": 1.1351
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1003,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.138,
+     "greedy": 1.1175,
+     "linear_whittle": 1.1285,
+     "shapley_whittle": 1.136,
+     "state_shapley_whittle": 1.1414
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1003,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1092,
+     "greedy": 1.1047,
+     "linear_whittle": 1.1229,
+     "shapley_whittle": 1.1255,
+     "state_shapley_whittle": 1.1247
+    },
+    "first_divergence": 17
+   },
+   {
+    "seed": 1003,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0258,
+     "greedy": 1.1079,
+     "linear_whittle": 1.1267,
+     "shapley_whittle": 1.1251,
+     "state_shapley_whittle": 1.1238
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1004,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0741,
+     "greedy": 1.0333,
+     "linear_whittle": 1.0312,
+     "shapley_whittle": 1.0358,
+     "state_shapley_whittle": 1.0299
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0737,
+     "greedy": 0.9991,
+     "linear_whittle": 1.0003,
+     "shapley_whittle": 1.0063,
+     "state_shapley_whittle": 1.0031
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1004,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0094,
+     "greedy": 1.0015,
+     "linear_whittle": 1.0301,
+     "shapley_whittle": 1.0404,
+     "state_shapley_whittle": 1.0317
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1004,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.009,
+     "greedy": 1.0671,
+     "linear_whittle": 1.0882,
+     "shapley_whittle": 1.0847,
+     "state_shapley_whittle": 1.0868
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1004,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0178,
+     "greedy": 0.979,
+     "linear_whittle": 0.9825,
+     "shapley_whittle": 0.9959,
+     "state_shapley_whittle": 0.9825
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1005,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.169,
+     "greedy": 1.0822,
+     "linear_whittle": 1.1377,
+     "shapley_whittle": 1.1546,
+     "state_shapley_whittle": 1.1441
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1005,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.135,
+     "greedy": 1.0861,
+     "linear_whittle": 1.1225,
+     "shapley_whittle": 1.1623,
+     "state_shapley_whittle": 1.156
+    },
+    "first_divergence": 11
+   },
+   {
+    "seed": 1005,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1425,
+     "greedy": 1.0529,
+     "linear_whittle": 1.1155,
+     "shapley_whittle": 1.142,
+     "state_shapley_whittle": 1.1315
+    },
+    "first_divergence": 15
+   },
+   {
+    "seed": 1005,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1277,
+     "greedy": 1.1003,
+     "linear_whittle": 1.1371,
+     "shapley_whittle": 1.148,
+     "state_shapley_whittle": 1.1456
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1005,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0832,
+     "greedy": 1.0767,
+     "linear_whittle": 1.1483,
+     "shapley_whittle": 1.1701,
+     "state_shapley_whittle": 1.1514
+    },
+    "first_divergence": 12
+   },
+   {
+    "seed": 1006,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.124,
+     "greedy": 1.1289,
+     "linear_whittle": 1.1724,
+     "shapley_whittle": 1.1801,
+     "state_shapley_whittle": 1.174
+    },
+    "first_divergence": 7
+   },
+   {
+    "seed": 1006,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1032,
+     "greedy": 1.1245,
+     "linear_whittle": 1.1773,
+     "shapley_whittle": 1.1844,
+     "state_shapley_whittle": 1.178
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1006,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2063,
+     "greedy": 1.1519,
+     "linear_whittle": 1.1821,
+     "shapley_whittle": 1.1952,
+     "state_shapley_whittle": 1.189
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1006,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1178,
+     "greedy": 1.1118,
+     "linear_whittle": 1.1429,
+     "shapley_whittle": 1.1558,
+     "state_shapley_whittle": 1.1458
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1006,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1252,
+     "greedy": 1.0568,
+     "linear_whittle": 1.1015,
+     "shapley_whittle": 1.114,
+     "state_shapley_whittle": 1.106
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1193,
+     "greedy": 1.1511,
+     "linear_whittle": 1.1702,
+     "shapley_whittle": 1.1908,
+     "state_shapley_whittle": 1.1707
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1007,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0068,
+     "greedy": 1.0851,
+     "linear_whittle": 1.0888,
+     "shapley_whittle": 1.1379,
+     "state_shapley_whittle": 1.0966
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0571,
+     "greedy": 1.0254,
+     "linear_whittle": 1.0693,
+     "shapley_whittle": 1.099,
+     "state_shapley_whittle": 1.0784
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0327,
+     "greedy": 1.0738,
+     "linear_whittle": 1.1079,
+     "shapley_whittle": 1.1336,
+     "state_shapley_whittle": 1.1305
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1007,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0595,
+     "greedy": 1.0969,
+     "linear_whittle": 1.1052,
+     "shapley_whittle": 1.1426,
+     "state_shapley_whittle": 1.1312
+    },
+    "first_divergence": 7
+   },
+   {
+    "seed": 1008,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1336,
+     "greedy": 1.2407,
+     "linear_whittle": 1.2506,
+     "shapley_whittle": 1.2598,
+     "state_shapley_whittle": 1.2626
+    },
+    "first_divergence": 2
+   },
+   {
+    "seed": 1008,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3348,
+     "greedy": 1.2704,
+     "linear_whittle": 1.273,
+     "shapley_whittle": 1.284,
+     "state_shapley_whittle": 1.2741
+    },
+    "first_divergence": 8
+   },
+   {
+    "seed": 1008,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3579,
+     "greedy": 1.2939,
+     "linear_whittle": 1.3188,
+     "shapley_whittle": 1.3358,
+     "state_shapley_whittle": 1.3292
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1008,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3631,
+     "greedy": 1.2627,
+     "linear_whittle": 1.2935,
+     "shapley_whittle": 1.2951,
+     "state_shapley_whittle": 1.2929
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1008,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2347,
+     "greedy": 1.1575,
+     "linear_whittle": 1.1708,
+     "shapley_whittle": 1.199,
+     "state_shapley_whittle": 1.1982
+    },
+    "first_divergence": 36
+   },
+   {
+    "seed": 1009,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0993,
+     "greedy": 1.0251,
+     "linear_whittle": 1.0418,
+     "shapley_whittle": 1.0448,
+     "state_shapley_whittle": 1.0358
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1009,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1242,
+     "greedy": 1.047,
+     "linear_whittle": 1.0754,
+     "shapley_whittle": 1.0756,
+     "state_shapley_whittle": 1.0753
+    },
+    "first_divergence": 6
+   },
+   {
+    "seed": 1009,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1683,
+     "greedy": 1.1155,
+     "linear_whittle": 1.1392,
+     "shapley_whittle": 1.1394,
+     "state_shapley_whittle": 1.1373
+    },
+    "first_divergence": 21
+   },
+   {
+    "seed": 1009,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0662,
+     "greedy": 1.0116,
+     "linear_whittle": 1.0183,
+     "shapley_whittle": 1.0173,
+     "state_shapley_whittle": 1.0158
+    },
+    "first_divergence": 12
+   },
+   {
+    "seed": 1009,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1015,
+     "greedy": 1.0311,
+     "linear_whittle": 1.044,
+     "shapley_whittle": 1.0461,
+     "state_shapley_whittle": 1.0397
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1010,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0441,
+     "greedy": 1.051,
+     "linear_whittle": 1.0458,
+     "shapley_whittle": 1.0656,
+     "state_shapley_whittle": 1.0642
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0151,
+     "greedy": 1.0209,
+     "linear_whittle": 1.0107,
+     "shapley_whittle": 1.026,
+     "state_shapley_whittle": 1.026
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0174,
+     "greedy": 1.0415,
+     "linear_whittle": 1.0344,
+     "shapley_whittle": 1.0444,
+     "state_shapley_whittle": 1.0454
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0192,
+     "greedy": 1.0208,
+     "linear_whittle": 1.0231,
+     "shapley_whittle": 1.0367,
+     "state_shapley_whittle": 1.0367
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9946,
+     "greedy": 1.0008,
+     "linear_whittle": 0.9892,
+     "shapley_whittle": 1.007,
+     "state_shapley_whittle": 1.007
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1011,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9822,
+     "greedy": 1.1358,
+     "linear_whittle": 1.1613,
+     "shapley_whittle": 1.1745,
+     "state_shapley_whittle": 1.1613
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1011,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1469,
+     "greedy": 1.1633,
+     "linear_whittle": 1.2636,
+     "shapley_whittle": 1.3014,
+     "state_shapley_whittle": 1.2636
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1124,
+     "greedy": 1.1907,
+     "linear_whittle": 1.2181,
+     "shapley_whittle": 1.2364,
+     "state_shapley_whittle": 1.2181
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1011,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9425,
+     "greedy": 1.1445,
+     "linear_whittle": 1.194,
+     "shapley_whittle": 1.2173,
+     "state_shapley_whittle": 1.194
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1011,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0086,
+     "greedy": 1.1061,
+     "linear_whittle": 1.1334,
+     "shapley_whittle": 1.1385,
+     "state_shapley_whittle": 1.1334
+    },
+    "first_divergence": 5
+   },
+   {
+    "seed": 1012,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1133,
+     "greedy": 1.1992,
+     "linear_whittle": 1.2352,
+     "shapley_whittle": 1.2459,
+     "state_shapley_whittle": 1.2375
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1012,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1306,
+     "greedy": 1.1344,
+     "linear_whittle": 1.1403,
+     "shapley_whittle": 1.1504,
+     "state_shapley_whittle": 1.1417
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1012,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1013,
+     "greedy": 1.175,
+     "linear_whittle": 1.1889,
+     "shapley_whittle": 1.2011,
+     "state_shapley_whittle": 1.1942
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1012,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1513,
+     "greedy": 1.1707,
+     "linear_whittle": 1.178,
+     "shapley_whittle": 1.1847,
+     "state_shapley_whittle": 1.1796
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1012,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0962,
+     "greedy": 1.1714,
+     "linear_whittle": 1.1978,
+     "shapley_whittle": 1.1998,
+     "state_shapley_whittle": 1.1985
+    },
+    "first_divergence": 3
+   },
+   {
+    "seed": 1013,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0346,
+     "greedy": 0.9651,
+     "linear_whittle": 0.9788,
+     "shapley_whittle": 0.9971,
+     "state_shapley_whittle": 0.9808
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1013,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0002,
+     "greedy": 0.953,
+     "linear_whittle": 0.9624,
+     "shapley_whittle": 0.9986,
+     "state_shapley_whittle": 0.9736
+    },
+    "first_divergence": 1
+   },
+   {
+    "seed": 1013,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0733,
+     "greedy": 0.9962,
+     "linear_whittle": 1.0015,
+     "shapley_whittle": 1.0367,
+     "state_shapley_whittle": 1.0049
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0213,
+     "greedy": 0.9478,
+     "linear_whittle": 0.9543,
+     "shapley_whittle": 0.9863,
+     "state_shapley_whittle": 0.9634
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1013,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9742,
+     "greedy": 0.9572,
+     "linear_whittle": 0.9563,
+     "shapley_whittle": 0.9876,
+     "state_shapley_whittle": 0.9625
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1014,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1977,
+     "greedy": 1.1515,
+     "linear_whittle": 1.1794,
+     "shapley_whittle": 1.1828,
+     "state_shapley_whittle": 1.1794
+    },
+    "first_divergence": 18
+   },
+   {
+    "seed": 1014,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.071,
+     "greedy": 1.0561,
+     "linear_whittle": 1.0729,
+     "shapley_whittle": 1.0758,
+     "state_shapley_whittle": 1.0729
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1014,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.111,
+     "greedy": 1.0558,
+     "linear_whittle": 1.097,
+     "shapley_whittle": 1.0987,
+     "state_shapley_whittle": 1.097
+    },
+    "first_divergence": 34
+   },
+   {
+    "seed": 1014,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1078,
+     "greedy": 1.105,
+     "linear_whittle": 1.1479,
+     "shapley_whittle": 1.151,
+     "state_shapley_whittle": 1.1479
+    },
+    "first_divergence": 8
+   },
+   {
+    "seed": 1014,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0837,
+     "greedy": 1.036,
+     "linear_whittle": 1.0638,
+     "shapley_whittle": 1.0644,
+     "state_shapley_whittle": 1.0638
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1015,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0555,
+     "greedy": 1.0161,
+     "linear_whittle": 1.0586,
+     "shapley_whittle": 1.0586,
+     "state_shapley_whittle": 1.0585
+    },
+    "first_divergence": 0
+   },
+   {
+    "seed": 1015,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1034,
+     "greedy": 1.0414,
+     "linear_whittle": 1.0545,
+     "shapley_whittle": 1.0539,
+     "state_shapley_whittle": 1.0539
+    },
+    "first_divergence": 14
+   },
+   {
+    "seed": 1015,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0501,
+     "greedy": 0.9782,
+     "linear_whittle": 0.986,
+     "shapley_whittle": 0.9866,
+     "state_shapley_whittle": 0.986
+    },
+    "first_divergence": 22
+   },
+   {
+    "seed": 1015,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0881,
+     "greedy": 0.985,
+     "linear_whittle": 1.0134,
+     "shapley_whittle": 1.0154,
+     "state_shapley_whittle": 1.0141
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1015,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0625,
+     "greedy": 1.015,
+     "linear_whittle": 1.0329,
+     "shapley_whittle": 1.0329,
+     "state_shapley_whittle": 1.0329
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1496,
+     "greedy": 1.0687,
+     "linear_whittle": 1.0872,
+     "shapley_whittle": 1.089,
+     "state_shapley_whittle": 1.0893
+    },
+    "first_divergence": 19
+   },
+   {
+    "seed": 1016,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0416,
+     "greedy": 1.0367,
+     "linear_whittle": 1.0659,
+     "shapley_whittle": 1.0659,
+     "state_shapley_whittle": 1.0663
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.11,
+     "greedy": 1.0383,
+     "linear_whittle": 1.0452,
+     "shapley_whittle": 1.0452,
+     "state_shapley_whittle": 1.046
+    },
+    "first_divergence": 38
+   },
+   {
+    "seed": 1016,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1207,
+     "greedy": 1.0729,
+     "linear_whittle": 1.0931,
+     "shapley_whittle": 1.0931,
+     "state_shapley_whittle": 1.1025
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1817,
+     "greedy": 1.0796,
+     "linear_whittle": 1.1228,
+     "shapley_whittle": 1.1228,
+     "state_shapley_whittle": 1.1173
+    },
+    "first_divergence": 4
+   },
+   {
+    "seed": 1017,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0365,
+     "greedy": 1.053,
+     "linear_whittle": 1.0891,
+     "shapley_whittle": 1.09,
+     "state_shapley_whittle": 1.09
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0569,
+     "greedy": 1.0348,
+     "linear_whittle": 1.0649,
+     "shapley_whittle": 1.0648,
+     "state_shapley_whittle": 1.0646
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0427,
+     "greedy": 1.0065,
+     "linear_whittle": 1.0185,
+     "shapley_whittle": 1.0209,
+     "state_shapley_whittle": 1.0206
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.086,
+     "greedy": 1.0349,
+     "linear_whittle": 1.0794,
+     "shapley_whittle": 1.0816,
+     "state_shapley_whittle": 1.0813
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0658,
+     "greedy": 1.0809,
+     "linear_whittle": 1.108,
+     "shapley_whittle": 1.1191,
+     "state_shapley_whittle": 1.1126
+    },
+    "first_divergence": 0
+   }
+  ],
+  "linear": [
+   {
+    "seed": 1000,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.326,
+     "greedy": 1.4348,
+     "linear_whittle": 1.6423,
+     "shapley_whittle": 1.6423,
+     "state_shapley_whittle": 1.6423
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1000,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.5452,
+     "greedy": 1.5183,
+     "linear_whittle": 1.8565,
+     "shapley_whittle": 1.8565,
+     "state_shapley_whittle": 1.8565
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1000,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3797,
+     "greedy": 1.5641,
+     "linear_whittle": 1.7586,
+     "shapley_whittle": 1.7586,
+     "state_shapley_whittle": 1.7586
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1000,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3215,
+     "greedy": 1.4969,
+     "linear_whittle": 1.6406,
+     "shapley_whittle": 1.6406,
+     "state_shapley_whittle": 1.6406
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1000,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1981,
+     "greedy": 1.4764,
+     "linear_whittle": 1.604,
+     "shapley_whittle": 1.604,
+     "state_shapley_whittle": 1.604
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1001,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.983,
+     "greedy": 1.4712,
+     "linear_whittle": 1.7134,
+     "shapley_whittle": 1.7134,
+     "state_shapley_whittle": 1.7134
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1001,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.045,
+     "greedy": 1.4697,
+     "linear_whittle": 1.6808,
+     "shapley_whittle": 1.6808,
+     "state_shapley_whittle": 1.6808
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1001,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1273,
+     "greedy": 1.5442,
+     "linear_whittle": 1.781,
+     "shapley_whittle": 1.781,
+     "state_shapley_whittle": 1.781
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1001,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1193,
+     "greedy": 1.5311,
+     "linear_whittle": 1.8008,
+     "shapley_whittle": 1.8008,
+     "state_shapley_whittle": 1.8008
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1001,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0973,
+     "greedy": 1.4076,
+     "linear_whittle": 1.6913,
+     "shapley_whittle": 1.6913,
+     "state_shapley_whittle": 1.6913
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1002,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3289,
+     "greedy": 1.8432,
+     "linear_whittle": 1.9958,
+     "shapley_whittle": 1.9958,
+     "state_shapley_whittle": 1.9958
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1002,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2865,
+     "greedy": 1.8367,
+     "linear_whittle": 1.8963,
+     "shapley_whittle": 1.8963,
+     "state_shapley_whittle": 1.8963
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1002,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3188,
+     "greedy": 1.778,
+     "linear_whittle": 1.8161,
+     "shapley_whittle": 1.8161,
+     "state_shapley_whittle": 1.8161
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1002,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.207,
+     "greedy": 1.7068,
+     "linear_whittle": 1.7642,
+     "shapley_whittle": 1.7642,
+     "state_shapley_whittle": 1.7642
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1002,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2353,
+     "greedy": 1.7438,
+     "linear_whittle": 1.7497,
+     "shapley_whittle": 1.7497,
+     "state_shapley_whittle": 1.7497
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1003,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2052,
+     "greedy": 1.5749,
+     "linear_whittle": 1.7629,
+     "shapley_whittle": 1.7629,
+     "state_shapley_whittle": 1.7629
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1003,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0828,
+     "greedy": 1.6651,
+     "linear_whittle": 1.828,
+     "shapley_whittle": 1.828,
+     "state_shapley_whittle": 1.828
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1003,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2148,
+     "greedy": 1.6602,
+     "linear_whittle": 1.7822,
+     "shapley_whittle": 1.7822,
+     "state_shapley_whittle": 1.7822
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1003,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2459,
+     "greedy": 1.6884,
+     "linear_whittle": 1.8731,
+     "shapley_whittle": 1.8731,
+     "state_shapley_whittle": 1.8731
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1003,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0897,
+     "greedy": 1.7229,
+     "linear_whittle": 1.894,
+     "shapley_whittle": 1.894,
+     "state_shapley_whittle": 1.894
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1004,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9745,
+     "greedy": 1.534,
+     "linear_whittle": 1.5534,
+     "shapley_whittle": 1.5534,
+     "state_shapley_whittle": 1.5534
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1004,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9921,
+     "greedy": 1.4254,
+     "linear_whittle": 1.4576,
+     "shapley_whittle": 1.4576,
+     "state_shapley_whittle": 1.4576
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1004,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.929,
+     "greedy": 1.378,
+     "linear_whittle": 1.5414,
+     "shapley_whittle": 1.5414,
+     "state_shapley_whittle": 1.5414
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1004,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9862,
+     "greedy": 1.5633,
+     "linear_whittle": 1.6907,
+     "shapley_whittle": 1.6907,
+     "state_shapley_whittle": 1.6907
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1004,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9077,
+     "greedy": 1.3894,
+     "linear_whittle": 1.4398,
+     "shapley_whittle": 1.4398,
+     "state_shapley_whittle": 1.4398
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1005,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2993,
+     "greedy": 1.4948,
+     "linear_whittle": 1.5538,
+     "shapley_whittle": 1.5538,
+     "state_shapley_whittle": 1.5538
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1005,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1511,
+     "greedy": 1.4424,
+     "linear_whittle": 1.5096,
+     "shapley_whittle": 1.5096,
+     "state_shapley_whittle": 1.5096
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1005,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2293,
+     "greedy": 1.3589,
+     "linear_whittle": 1.4864,
+     "shapley_whittle": 1.4864,
+     "state_shapley_whittle": 1.4864
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1005,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2424,
+     "greedy": 1.5375,
+     "linear_whittle": 1.575,
+     "shapley_whittle": 1.575,
+     "state_shapley_whittle": 1.575
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1005,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1536,
+     "greedy": 1.3403,
+     "linear_whittle": 1.479,
+     "shapley_whittle": 1.479,
+     "state_shapley_whittle": 1.479
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1006,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.097,
+     "greedy": 1.593,
+     "linear_whittle": 1.8458,
+     "shapley_whittle": 1.8458,
+     "state_shapley_whittle": 1.8458
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1006,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0833,
+     "greedy": 1.5294,
+     "linear_whittle": 1.7706,
+     "shapley_whittle": 1.7706,
+     "state_shapley_whittle": 1.7706
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1006,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1995,
+     "greedy": 1.6542,
+     "linear_whittle": 1.8117,
+     "shapley_whittle": 1.8117,
+     "state_shapley_whittle": 1.8117
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1006,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0841,
+     "greedy": 1.6257,
+     "linear_whittle": 1.7993,
+     "shapley_whittle": 1.7993,
+     "state_shapley_whittle": 1.7993
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1006,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0949,
+     "greedy": 1.4308,
+     "linear_whittle": 1.6601,
+     "shapley_whittle": 1.6601,
+     "state_shapley_whittle": 1.6601
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1007,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0827,
+     "greedy": 1.6902,
+     "linear_whittle": 1.7506,
+     "shapley_whittle": 1.7506,
+     "state_shapley_whittle": 1.7506
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1007,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9553,
+     "greedy": 1.6204,
+     "linear_whittle": 1.6655,
+     "shapley_whittle": 1.6655,
+     "state_shapley_whittle": 1.6655
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1007,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0369,
+     "greedy": 1.4085,
+     "linear_whittle": 1.552,
+     "shapley_whittle": 1.552,
+     "state_shapley_whittle": 1.552
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1007,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0199,
+     "greedy": 1.5242,
+     "linear_whittle": 1.694,
+     "shapley_whittle": 1.694,
+     "state_shapley_whittle": 1.694
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1007,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9568,
+     "greedy": 1.5981,
+     "linear_whittle": 1.6385,
+     "shapley_whittle": 1.6385,
+     "state_shapley_whittle": 1.6385
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1008,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1228,
+     "greedy": 1.6038,
+     "linear_whittle": 1.8523,
+     "shapley_whittle": 1.8523,
+     "state_shapley_whittle": 1.8523
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1008,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.454,
+     "greedy": 1.7879,
+     "linear_whittle": 1.9586,
+     "shapley_whittle": 1.9586,
+     "state_shapley_whittle": 1.9586
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1008,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3637,
+     "greedy": 1.766,
+     "linear_whittle": 2.0043,
+     "shapley_whittle": 2.0043,
+     "state_shapley_whittle": 2.0043
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1008,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.4967,
+     "greedy": 1.812,
+     "linear_whittle": 2.1155,
+     "shapley_whittle": 2.1155,
+     "state_shapley_whittle": 2.1155
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1008,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.292,
+     "greedy": 1.6347,
+     "linear_whittle": 1.8427,
+     "shapley_whittle": 1.8427,
+     "state_shapley_whittle": 1.8427
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1009,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1023,
+     "greedy": 1.5553,
+     "linear_whittle": 1.7045,
+     "shapley_whittle": 1.7045,
+     "state_shapley_whittle": 1.7045
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1009,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2226,
+     "greedy": 1.6473,
+     "linear_whittle": 1.8449,
+     "shapley_whittle": 1.8449,
+     "state_shapley_whittle": 1.8449
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1009,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2834,
+     "greedy": 1.7343,
+     "linear_whittle": 2.0587,
+     "shapley_whittle": 2.0587,
+     "state_shapley_whittle": 2.0587
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1009,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.025,
+     "greedy": 1.6815,
+     "linear_whittle": 1.7255,
+     "shapley_whittle": 1.7255,
+     "state_shapley_whittle": 1.7255
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1009,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.079,
+     "greedy": 1.6142,
+     "linear_whittle": 1.7042,
+     "shapley_whittle": 1.7042,
+     "state_shapley_whittle": 1.7042
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9224,
+     "greedy": 1.7064,
+     "linear_whittle": 1.7531,
+     "shapley_whittle": 1.7531,
+     "state_shapley_whittle": 1.7531
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8964,
+     "greedy": 1.6205,
+     "linear_whittle": 1.6713,
+     "shapley_whittle": 1.6713,
+     "state_shapley_whittle": 1.6713
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.872,
+     "greedy": 1.6261,
+     "linear_whittle": 1.747,
+     "shapley_whittle": 1.747,
+     "state_shapley_whittle": 1.747
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8841,
+     "greedy": 1.6345,
+     "linear_whittle": 1.7075,
+     "shapley_whittle": 1.7075,
+     "state_shapley_whittle": 1.7075
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1010,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8224,
+     "greedy": 1.6421,
+     "linear_whittle": 1.6384,
+     "shapley_whittle": 1.6384,
+     "state_shapley_whittle": 1.6384
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1011,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8306,
+     "greedy": 1.7287,
+     "linear_whittle": 1.8503,
+     "shapley_whittle": 1.8503,
+     "state_shapley_whittle": 1.8503
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1011,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1445,
+     "greedy": 1.528,
+     "linear_whittle": 1.9416,
+     "shapley_whittle": 1.9416,
+     "state_shapley_whittle": 1.9416
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1011,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1762,
+     "greedy": 1.832,
+     "linear_whittle": 2.0023,
+     "shapley_whittle": 2.0023,
+     "state_shapley_whittle": 2.0023
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1011,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8587,
+     "greedy": 1.625,
+     "linear_whittle": 1.9492,
+     "shapley_whittle": 1.9492,
+     "state_shapley_whittle": 1.9492
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1011,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9524,
+     "greedy": 1.6363,
+     "linear_whittle": 1.7723,
+     "shapley_whittle": 1.7723,
+     "state_shapley_whittle": 1.7723
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1012,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1388,
+     "greedy": 1.6522,
+     "linear_whittle": 1.8263,
+     "shapley_whittle": 1.8263,
+     "state_shapley_whittle": 1.8263
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1012,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1363,
+     "greedy": 1.5954,
+     "linear_whittle": 1.6781,
+     "shapley_whittle": 1.6781,
+     "state_shapley_whittle": 1.6781
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1012,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0996,
+     "greedy": 1.6284,
+     "linear_whittle": 1.7392,
+     "shapley_whittle": 1.7392,
+     "state_shapley_whittle": 1.7392
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1012,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2159,
+     "greedy": 1.6074,
+     "linear_whittle": 1.6753,
+     "shapley_whittle": 1.6753,
+     "state_shapley_whittle": 1.6753
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1012,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0637,
+     "greedy": 1.5802,
+     "linear_whittle": 1.7214,
+     "shapley_whittle": 1.7214,
+     "state_shapley_whittle": 1.7214
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1013,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8911,
+     "greedy": 1.3652,
+     "linear_whittle": 1.3956,
+     "shapley_whittle": 1.3956,
+     "state_shapley_whittle": 1.3956
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1013,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8672,
+     "greedy": 1.3546,
+     "linear_whittle": 1.3905,
+     "shapley_whittle": 1.3905,
+     "state_shapley_whittle": 1.3905
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1013,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9088,
+     "greedy": 1.4762,
+     "linear_whittle": 1.4956,
+     "shapley_whittle": 1.4956,
+     "state_shapley_whittle": 1.4956
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1013,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8941,
+     "greedy": 1.3539,
+     "linear_whittle": 1.3617,
+     "shapley_whittle": 1.3617,
+     "state_shapley_whittle": 1.3617
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1013,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8783,
+     "greedy": 1.3803,
+     "linear_whittle": 1.3931,
+     "shapley_whittle": 1.3931,
+     "state_shapley_whittle": 1.3931
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1014,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3579,
+     "greedy": 1.7965,
+     "linear_whittle": 1.9469,
+     "shapley_whittle": 1.9469,
+     "state_shapley_whittle": 1.9469
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1014,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2146,
+     "greedy": 1.6622,
+     "linear_whittle": 1.6676,
+     "shapley_whittle": 1.6676,
+     "state_shapley_whittle": 1.6676
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1014,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2028,
+     "greedy": 1.4884,
+     "linear_whittle": 1.6057,
+     "shapley_whittle": 1.6057,
+     "state_shapley_whittle": 1.6057
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1014,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.1679,
+     "greedy": 1.699,
+     "linear_whittle": 1.851,
+     "shapley_whittle": 1.851,
+     "state_shapley_whittle": 1.851
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1014,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2733,
+     "greedy": 1.6219,
+     "linear_whittle": 1.6812,
+     "shapley_whittle": 1.6812,
+     "state_shapley_whittle": 1.6812
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1015,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9867,
+     "greedy": 1.4108,
+     "linear_whittle": 1.7524,
+     "shapley_whittle": 1.7524,
+     "state_shapley_whittle": 1.7524
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1015,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0503,
+     "greedy": 1.5329,
+     "linear_whittle": 1.7005,
+     "shapley_whittle": 1.7005,
+     "state_shapley_whittle": 1.7005
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1015,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0041,
+     "greedy": 1.5935,
+     "linear_whittle": 1.6434,
+     "shapley_whittle": 1.6434,
+     "state_shapley_whittle": 1.6434
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1015,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.0965,
+     "greedy": 1.5032,
+     "linear_whittle": 1.7194,
+     "shapley_whittle": 1.7194,
+     "state_shapley_whittle": 1.7194
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1015,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9529,
+     "greedy": 1.5237,
+     "linear_whittle": 1.7291,
+     "shapley_whittle": 1.7291,
+     "state_shapley_whittle": 1.7291
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2365,
+     "greedy": 1.7508,
+     "linear_whittle": 1.7973,
+     "shapley_whittle": 1.7973,
+     "state_shapley_whittle": 1.7973
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2098,
+     "greedy": 1.6395,
+     "linear_whittle": 1.7451,
+     "shapley_whittle": 1.7451,
+     "state_shapley_whittle": 1.7451
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.322,
+     "greedy": 1.7459,
+     "linear_whittle": 1.7707,
+     "shapley_whittle": 1.7707,
+     "state_shapley_whittle": 1.7707
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.2466,
+     "greedy": 1.6723,
+     "linear_whittle": 1.782,
+     "shapley_whittle": 1.782,
+     "state_shapley_whittle": 1.782
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1016,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 1.3063,
+     "greedy": 1.6731,
+     "linear_whittle": 1.8059,
+     "shapley_whittle": 1.8059,
+     "state_shapley_whittle": 1.8059
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 0,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8967,
+     "greedy": 1.6349,
+     "linear_whittle": 1.8122,
+     "shapley_whittle": 1.8122,
+     "state_shapley_whittle": 1.8122
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 1,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9495,
+     "greedy": 1.7051,
+     "linear_whittle": 1.8649,
+     "shapley_whittle": 1.8649,
+     "state_shapley_whittle": 1.8649
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 2,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.8875,
+     "greedy": 1.6388,
+     "linear_whittle": 1.72,
+     "shapley_whittle": 1.72,
+     "state_shapley_whittle": 1.72
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 3,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9641,
+     "greedy": 1.5968,
+     "linear_whittle": 1.8385,
+     "shapley_whittle": 1.8385,
+     "state_shapley_whittle": 1.8385
+    },
+    "first_divergence": null
+   },
+   {
+    "seed": 1017,
+    "init": 4,
+    "normalized": {
+     "random": 1.0,
+     "vanilla": 0.9995,
+     "greedy": 1.8307,
+     "linear_whittle": 2.0235,
+     "shapley_whittle": 2.0235,
+     "state_shapley_whittle": 2.0235
+    },
+    "first_divergence": null
+   }
+  ]
+ },
+ "data_sha256": "7e4615b205887789115a228828a8ef2a9d7ff07f247bfcdf100ec11a73e550f8"
+}

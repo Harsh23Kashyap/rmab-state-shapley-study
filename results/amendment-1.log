@@ -1,0 +1,57 @@
+{
+  "policies": [
+    "shapley_whittle",
+    "state_shapley_whittle"
+  ],
+  "replicates": 4,
+  "rewards": {
+    "linear": {
+      "cells": 90,
+      "means_match_stored": 90,
+      "replicate0_matches_stored_divergence": 90,
+      "replicate0_never_diverged_cells": 90,
+      "of_those_diverged_on_a_later_replicate": 0,
+      "cells_never_diverged_any_replicate": 90,
+      "of_those_nonzero_mean_difference": 0,
+      "replicate_runs": 360,
+      "replicate_runs_never_diverged": 360,
+      "of_those_nonzero_difference": 0
+    },
+    "probability": {
+      "cells": 90,
+      "means_match_stored": 90,
+      "replicate0_matches_stored_divergence": 90,
+      "replicate0_never_diverged_cells": 14,
+      "of_those_diverged_on_a_later_replicate": 11,
+      "cells_never_diverged_any_replicate": 3,
+      "of_those_nonzero_mean_difference": 0,
+      "replicate_runs": 360,
+      "replicate_runs_never_diverged": 46,
+      "of_those_nonzero_difference": 0
+    },
+    "max": {
+      "cells": 90,
+      "means_match_stored": 90,
+      "replicate0_matches_stored_divergence": 90,
+      "replicate0_never_diverged_cells": 6,
+      "of_those_diverged_on_a_later_replicate": 4,
+      "cells_never_diverged_any_replicate": 2,
+      "of_those_nonzero_mean_difference": 0,
+      "replicate_runs": 360,
+      "replicate_runs_never_diverged": 29,
+      "of_those_nonzero_difference": 0
+    },
+    "subset": {
+      "cells": 90,
+      "means_match_stored": 90,
+      "replicate0_matches_stored_divergence": 90,
+      "replicate0_never_diverged_cells": 0,
+      "of_those_diverged_on_a_later_replicate": 0,
+      "cells_never_diverged_any_replicate": 0,
+      "of_those_nonzero_mean_difference": 0,
+      "replicate_runs": 360,
+      "replicate_runs_never_diverged": 0,
+      "of_those_nonzero_difference": 0
+    }
+  }
+}

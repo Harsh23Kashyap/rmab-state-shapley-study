@@ -1,0 +1,6 @@
+# Structural numbers: publication year, arXiv id, equation and figure numbers, license version
+2024
+2406.00738
+2
+1
+4.0

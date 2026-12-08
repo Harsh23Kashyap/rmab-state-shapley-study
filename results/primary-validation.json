@@ -1,0 +1,480 @@
+{
+ "validator": "validate/validate_primary.py",
+ "inputs": {
+  "results/primary/linear.jsonl": "0cce980042dac4f724aa026f9d821fad16b078dab291ffd270344c0b339c5799",
+  "results/primary/max.jsonl": "4f10609d6060878d5ded39ae13af7b5bfd94561d3bb7b8939b581248f49db430",
+  "results/primary/probability.jsonl": "b789656508432e700d10929aca78f198cfbd7f44c2b45c8e9189bfec85a94535",
+  "results/primary/subset.jsonl": "32ec9c0eab2dbe50b0d928d1eba3712670ecf9f9322d33f5ca7bf89d40a0315b",
+  "results/primary-analysis.json": "5a9695d4c94231828e14761ca32e34bb944eb5bbd7c7620919007117b8a823a3"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "linear: membership is the 18 x 5 cohort, no duplicates",
+   "ok": true,
+   "detail": "90 cells, 90 unique, expected 90"
+  },
+  {
+   "name": "linear: cells in loop order (seed, init)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: reward field matches file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: all 6 policies present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: normalized == discounted / random (paper metric)",
+   "ok": true,
+   "detail": "0 of 540 values off"
+  },
+  {
+   "name": "linear: discounted rewards positive and finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: recomputed state_shapley_whittle-shapley_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: recomputed shapley_whittle-linear_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: recomputed means matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: recomputed mechanism matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: membership is the 18 x 5 cohort, no duplicates",
+   "ok": true,
+   "detail": "90 cells, 90 unique, expected 90"
+  },
+  {
+   "name": "max: cells in loop order (seed, init)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: reward field matches file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: all 6 policies present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: normalized == discounted / random (paper metric)",
+   "ok": true,
+   "detail": "0 of 540 values off"
+  },
+  {
+   "name": "max: discounted rewards positive and finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: recomputed state_shapley_whittle-shapley_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: recomputed shapley_whittle-linear_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: recomputed means matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "max: recomputed mechanism matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: membership is the 18 x 5 cohort, no duplicates",
+   "ok": true,
+   "detail": "90 cells, 90 unique, expected 90"
+  },
+  {
+   "name": "probability: cells in loop order (seed, init)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: reward field matches file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: all 6 policies present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: normalized == discounted / random (paper metric)",
+   "ok": true,
+   "detail": "0 of 540 values off"
+  },
+  {
+   "name": "probability: discounted rewards positive and finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: recomputed state_shapley_whittle-shapley_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: recomputed shapley_whittle-linear_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: recomputed means matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "probability: recomputed mechanism matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: membership is the 18 x 5 cohort, no duplicates",
+   "ok": true,
+   "detail": "90 cells, 90 unique, expected 90"
+  },
+  {
+   "name": "subset: cells in loop order (seed, init)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: reward field matches file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: all 6 policies present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: normalized == discounted / random (paper metric)",
+   "ok": true,
+   "detail": "0 of 540 values off"
+  },
+  {
+   "name": "subset: discounted rewards positive and finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: recomputed state_shapley_whittle-shapley_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: recomputed shapley_whittle-linear_whittle matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: recomputed means matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "subset: recomputed mechanism matches results/primary-analysis.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: Linear reward gives identical linear, pessimistic and state-conditioned Shapley-Whittle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: Random normalizes to exactly 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "linear: receipt exit 0 and input src/rmabg.py hash equals sealed hash",
+   "ok": true,
+   "detail": "ac26d18120209f6d"
+  },
+  {
+   "name": "max: receipt exit 0 and input src/rmabg.py hash equals sealed hash",
+   "ok": true,
+   "detail": "ac26d18120209f6d"
+  },
+  {
+   "name": "probability: receipt exit 0 and input src/rmabg.py hash equals sealed hash",
+   "ok": true,
+   "detail": "ac26d18120209f6d"
+  },
+  {
+   "name": "subset: receipt exit 0 and input src/rmabg.py hash equals sealed hash",
+   "ok": true,
+   "detail": "ac26d18120209f6d"
+  },
+  {
+   "name": "seal: PROTOCOL.md unchanged since freeze",
+   "ok": true
+  },
+  {
+   "name": "seal: environment/pyproject.toml unchanged since freeze",
+   "ok": true
+  },
+  {
+   "name": "seal: environment/uv.lock unchanged since freeze",
+   "ok": true
+  },
+  {
+   "name": "seal: scripts/analyze.py unchanged since freeze",
+   "ok": true
+  },
+  {
+   "name": "seal: scripts/run_primary.py unchanged since freeze",
+   "ok": true
+  },
+  {
+   "name": "seal: src/rmabg.py unchanged since freeze",
+   "ok": true
+  },
+  {
+   "name": "seal: tests/test_rmabg.py unchanged since freeze",
+   "ok": true
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two cells",
+   "rejected": true
+  },
+  {
+   "name": "score change on one cell",
+   "rejected": true
+  },
+  {
+   "name": "score change with normalized edited to match",
+   "rejected": true
+  },
+  {
+   "name": "membership: drop one cell",
+   "rejected": true
+  },
+  {
+   "name": "membership: replace a cohort seed with dev seed 900",
+   "rejected": true
+  },
+  {
+   "name": "membership: duplicate a cell",
+   "rejected": true
+  },
+  {
+   "name": "label flip: swap the two Shapley policies in one cell",
+   "rejected": true
+  },
+  {
+   "name": "label flip: wrong reward name on one cell",
+   "rejected": true
+  },
+  {
+   "name": "mechanism field flipped to never diverged",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.00972316947750874,
+  "primary_ci95": [
+   0.00342295997951464,
+   0.01602337897550284
+  ],
+  "primary_half_width": 0.006300209497994099,
+  "primary_verdict": "inconclusive",
+  "per_reward": {
+   "linear": {
+    "state_shapley_whittle-shapley_whittle": {
+     "n_seeds": 18,
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "half_width": 0.0,
+     "discordant_seeds": 0,
+     "verdict": "inconclusive"
+    },
+    "shapley_whittle-linear_whittle": {
+     "n_seeds": 18,
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "half_width": 0.0,
+     "discordant_seeds": 0,
+     "verdict": "inconclusive"
+    },
+    "means": {
+     "random": 1.0,
+     "vanilla": 1.111700440080526,
+     "greedy": 1.5933702558115594,
+     "linear_whittle": 1.7331648002398947,
+     "shapley_whittle": 1.7331648002398947,
+     "state_shapley_whittle": 1.7331648002398947
+    },
+    "mechanism": {
+     "cells_never_diverged": 90,
+     "cells": 90,
+     "nonzero_diff_without_divergence": 0
+    }
+   },
+   "max": {
+    "state_shapley_whittle-shapley_whittle": {
+     "n_seeds": 18,
+     "mean": -0.01127203872651656,
+     "sd": 0.011653018828490012,
+     "ci95": [
+      -0.01706745519974349,
+      -0.00547662225328963
+     ],
+     "half_width": 0.00579541647322693,
+     "discordant_seeds": 18,
+     "verdict": "inconclusive"
+    },
+    "shapley_whittle-linear_whittle": {
+     "n_seeds": 18,
+     "mean": 0.0253694851718701,
+     "sd": 0.01779702477752055,
+     "ci95": [
+      0.01651845934859548,
+      0.03422051099514471
+     ],
+     "half_width": 0.008851025823274617,
+     "discordant_seeds": 18,
+     "verdict": "inconclusive"
+    },
+    "means": {
+     "random": 1.0,
+     "vanilla": 1.1009766012808753,
+     "greedy": 1.078012058759221,
+     "linear_whittle": 1.1144687948820837,
+     "shapley_whittle": 1.139838280053954,
+     "state_shapley_whittle": 1.1285662413274373
+    },
+    "mechanism": {
+     "cells_never_diverged": 6,
+     "cells": 90,
+     "nonzero_diff_without_divergence": 4
+    }
+   },
+   "probability": {
+    "state_shapley_whittle-shapley_whittle": {
+     "n_seeds": 18,
+     "mean": -0.006955826220826789,
+     "sd": 0.0076767179482496554,
+     "ci95": [
+      -0.010773701941479669,
+      -0.003137950500173909
+     ],
+     "half_width": 0.0038178757206528803,
+     "discordant_seeds": 18,
+     "verdict": "state-conditioned worse"
+    },
+    "shapley_whittle-linear_whittle": {
+     "n_seeds": 18,
+     "mean": 0.01212957074257742,
+     "sd": 0.011004253832482904,
+     "ci95": [
+      0.006656805712761896,
+      0.017602335772392945
+     ],
+     "half_width": 0.005472765029815524,
+     "discordant_seeds": 18,
+     "verdict": "inconclusive"
+    },
+    "means": {
+     "random": 1.0,
+     "vanilla": 1.1003680212642792,
+     "greedy": 1.0859473727204623,
+     "linear_whittle": 1.11231515164464,
+     "shapley_whittle": 1.1244447223872174,
+     "state_shapley_whittle": 1.1174888961663905
+    },
+    "mechanism": {
+     "cells_never_diverged": 14,
+     "cells": 90,
+     "nonzero_diff_without_divergence": 11
+    }
+   },
+   "subset": {
+    "state_shapley_whittle-shapley_whittle": {
+     "n_seeds": 18,
+     "mean": 0.00972316947750874,
+     "sd": 0.012668021399793901,
+     "ci95": [
+      0.00342295997951464,
+      0.01602337897550284
+     ],
+     "half_width": 0.006300209497994099,
+     "discordant_seeds": 18,
+     "verdict": "inconclusive"
+    },
+    "shapley_whittle-linear_whittle": {
+     "n_seeds": 18,
+     "mean": 0.0471339057072451,
+     "sd": 0.040869483196660165,
+     "ci95": [
+      0.026808213313174963,
+      0.06745959810131524
+     ],
+     "half_width": 0.020325692394070137,
+     "discordant_seeds": 18,
+     "verdict": "inconclusive"
+    },
+    "means": {
+     "random": 1.0,
+     "vanilla": 1.0712171237996084,
+     "greedy": 1.3495507351869642,
+     "linear_whittle": 1.3610576577248552,
+     "shapley_whittle": 1.4081915634321003,
+     "state_shapley_whittle": 1.4179147329096091
+    },
+    "mechanism": {
+     "cells_never_diverged": 0,
+     "cells": 90,
+     "nonzero_diff_without_divergence": 0
+    }
+   }
+  }
+ },
+ "notes": [
+  "t(17, 0.975) = 2.110 taken from PROTOCOL.md, not recomputed.",
+  "The mechanism counts are recomputed as defined; they do not test whether first_divergence itself is computed correctly (see AMENDMENT-1.md)."
+ ]
+}

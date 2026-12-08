@@ -1,0 +1,110 @@
+{
+ "linear": {
+  "n_cells": 15,
+  "means": {
+   "random": 1.0,
+   "vanilla": 1.293,
+   "greedy": 1.6348,
+   "linear_whittle": 1.7936,
+   "shapley_whittle": 1.7936,
+   "state_shapley_whittle": 1.7936
+  },
+  "paired": {
+   "state_shapley_whittle-shapley_whittle": {
+    "mean": 0.0,
+    "cell_sd": 0.0,
+    "seed_sd": 0.0,
+    "nonzero_cells": 0,
+    "cells": 15
+   },
+   "shapley_whittle-linear_whittle": {
+    "mean": 0.0,
+    "cell_sd": 0.0,
+    "seed_sd": 0.0,
+    "nonzero_cells": 0,
+    "cells": 15
+   }
+  }
+ },
+ "probability": {
+  "n_cells": 15,
+  "means": {
+   "random": 1.0,
+   "vanilla": 1.1511,
+   "greedy": 1.0851,
+   "linear_whittle": 1.1343,
+   "shapley_whittle": 1.1422,
+   "state_shapley_whittle": 1.1387
+  },
+  "paired": {
+   "state_shapley_whittle-shapley_whittle": {
+    "mean": -0.0035,
+    "cell_sd": 0.0062,
+    "seed_sd": 0.0042,
+    "nonzero_cells": 11,
+    "cells": 15
+   },
+   "shapley_whittle-linear_whittle": {
+    "mean": 0.0079,
+    "cell_sd": 0.0101,
+    "seed_sd": 0.0021,
+    "nonzero_cells": 12,
+    "cells": 15
+   }
+  }
+ },
+ "max": {
+  "n_cells": 15,
+  "means": {
+   "random": 1.0,
+   "vanilla": 1.1859,
+   "greedy": 1.073,
+   "linear_whittle": 1.1414,
+   "shapley_whittle": 1.1544,
+   "state_shapley_whittle": 1.148
+  },
+  "paired": {
+   "state_shapley_whittle-shapley_whittle": {
+    "mean": -0.0064,
+    "cell_sd": 0.0095,
+    "seed_sd": 0.0062,
+    "nonzero_cells": 14,
+    "cells": 15
+   },
+   "shapley_whittle-linear_whittle": {
+    "mean": 0.013,
+    "cell_sd": 0.0128,
+    "seed_sd": 0.005,
+    "nonzero_cells": 14,
+    "cells": 15
+   }
+  }
+ },
+ "subset": {
+  "n_cells": 15,
+  "means": {
+   "random": 1.0,
+   "vanilla": 1.0547,
+   "greedy": 1.3518,
+   "linear_whittle": 1.3882,
+   "shapley_whittle": 1.4213,
+   "state_shapley_whittle": 1.4347
+  },
+  "paired": {
+   "state_shapley_whittle-shapley_whittle": {
+    "mean": 0.0135,
+    "cell_sd": 0.0138,
+    "seed_sd": 0.0052,
+    "nonzero_cells": 15,
+    "cells": 15
+   },
+   "shapley_whittle-linear_whittle": {
+    "mean": 0.0331,
+    "cell_sd": 0.0181,
+    "seed_sd": 0.0086,
+    "nonzero_cells": 15,
+    "cells": 15
+   }
+  }
+ }
+}

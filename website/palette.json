@@ -1,0 +1,118 @@
+{
+ "pairs": [
+  {
+   "name": "text on page",
+   "fg": "#2a2620",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "muted on page",
+   "fg": "#5e574b",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "text on raised",
+   "fg": "#2a2620",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "muted on raised",
+   "fg": "#5e574b",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "accent text on page",
+   "fg": "#456b23",
+   "bg": "#f6f1e7",
+   "kind": "text"
+  },
+  {
+   "name": "accent text on raised",
+   "fg": "#456b23",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "clay text on raised",
+   "fg": "#a3402a",
+   "bg": "#fffdf8",
+   "kind": "text"
+  },
+  {
+   "name": "button text on accent",
+   "fg": "#fffdf8",
+   "bg": "#456b23",
+   "kind": "text"
+  },
+  {
+   "name": "hairline control on page",
+   "fg": "#8a7d66",
+   "bg": "#f6f1e7",
+   "kind": "ui"
+  },
+  {
+   "name": "crate outline selected",
+   "fg": "#2a2620",
+   "bg": "#fffdf8",
+   "kind": "ui"
+  },
+  {
+   "name": "dark text on page",
+   "fg": "#eee8dc",
+   "bg": "#1b1a16",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on page",
+   "fg": "#b5ad9e",
+   "bg": "#1b1a16",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on raised",
+   "fg": "#eee8dc",
+   "bg": "#25231e",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#b5ad9e",
+   "bg": "#25231e",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on page",
+   "fg": "#9cc46a",
+   "bg": "#1b1a16",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent on raised",
+   "fg": "#9cc46a",
+   "bg": "#25231e",
+   "kind": "text"
+  },
+  {
+   "name": "dark clay on raised",
+   "fg": "#e48a6e",
+   "bg": "#25231e",
+   "kind": "text"
+  },
+  {
+   "name": "dark button text on accent",
+   "fg": "#1b1a16",
+   "bg": "#9cc46a",
+   "kind": "text"
+  },
+  {
+   "name": "dark control line on page",
+   "fg": "#8f8676",
+   "bg": "#1b1a16",
+   "kind": "ui"
+  }
+ ]
+}

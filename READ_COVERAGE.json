@@ -1,0 +1,119 @@
+{
+  "paper": {
+    "title": "Global Rewards in Restless Multi-Armed Bandits",
+    "version": "arXiv 2406.00738v2",
+    "url": "https://arxiv.org/abs/2406.00738",
+    "pdf_sha256": "48deaae05439df7b9b0a919ba5d30e68138c9037e7a01b9acb686234478f4ae2"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Background and Notation",
+    "3 Defining Restless Multi-Armed Bandits with Global Rewards (definition and submodularity assumption)",
+    "4 Linear-Whittle and Shapley-Whittle Indices (4.1 definitions, 4.2 bounds as stated)",
+    "5 Adaptive Approaches (5.1 limitation lemma, 5.2 iterative indices, 5.3 MCTS overview)",
+    "6 Experiments (6.1 synthetic, 6.2 food rescue)",
+    "8 Limitations and Conclusion",
+    "Appendix A Experimental Details",
+    "Appendix B Baseline Details",
+    "Appendix C Policy Details",
+    "Appendix G Synthetic Transitions"
+  ],
+  "pages_total": 27,
+  "pages_read": 12,
+  "pages_skimmed": 15,
+  "pages_read_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13,
+    14,
+    17
+  ],
+  "pages_skimmed_list": [
+    10,
+    11,
+    12,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "figures_total": 3,
+  "figures_inspected": [
+    "Figure 1 (page 7, rendered as image): normalized reward of all policies, 4 rewards, N = 4 and N = 10",
+    "Figure 2 (page 7, rendered as image): Subset reward performance against theta_linear",
+    "Table 1 (page 9, LaTeX source): food rescue notifications and phone calls",
+    "Figure 3 (page 8): caption and text only, not as image"
+  ],
+  "code": {
+    "repo": "https://github.com/naveenr414/food-rescue-rmab",
+    "commit": "611e2ea614d4837d180b4e73afad7432029fe2b0",
+    "license": "none (no LICENSE file); read in private/ only",
+    "files_read": [
+      {
+        "path": "README.md",
+        "lines": 60
+      },
+      {
+        "path": "environment.yaml",
+        "lines": 23
+      },
+      {
+        "path": "rmab/compute_whittle.py",
+        "lines": 40
+      },
+      {
+        "path": "rmab/simulator.py",
+        "lines": 49
+      },
+      {
+        "path": "rmab/utils.py",
+        "lines": 123
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "rmab/fr_dynamics.py, rmab/fr_predictions.py, rmab/database.py",
+      "reason": "food rescue data path; data is proprietary"
+    },
+    {
+      "path": "rmab/dqn_policies.py",
+      "reason": "DQN baseline left out of the primary run"
+    },
+    {
+      "path": "rmab/mcts_policies.py, rmab/old_policies.py",
+      "reason": "MCTS policies left out of the primary run"
+    },
+    {
+      "path": "Appendix proofs (pages 18 to 27)",
+      "reason": "proofs not needed to reproduce Figure 1; skimmed"
+    },
+    {
+      "path": "7 Related Works (page 9)",
+      "reason": "skimmed; not needed to reproduce Figure 1"
+    }
+  ],
+  "open_questions": [
+    "Which q (maximum of P(0,0,1)) Figure 1 uses: the paper text does not state it; the code default in create_environment is max_transition_prob=0.25.",
+    "Equation 2 defines the Shapley value as a minimum over other-arm states s', but rmab/utils.py shapley_index_custom computes it at the current state only. Which one produced Figure 1?",
+    "Appendix A says T = 50 steps; run_multi_seed in rmab/simulator.py defaults to test_length=20. Which was used for Figure 1?",
+    "Figure 1 bar heights are read from the image only, so reported values carry a reading error of about 0.01 to 0.02."
+  ]
+}

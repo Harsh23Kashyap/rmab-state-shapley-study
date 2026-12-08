@@ -1,0 +1,4 @@
+{"reward": "linear", "returncode": 0, "seconds": 57.127}
+{"reward": "probability", "returncode": 0, "seconds": 48.983}
+{"reward": "max", "returncode": 0, "seconds": 47.818}
+{"reward": "subset", "returncode": 0, "seconds": 54.391}

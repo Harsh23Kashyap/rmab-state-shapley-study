@@ -1,0 +1,181 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the Subset reward, state-conditioned minus pessimistic Shapley-Whittle over 18 seeds: mean +0.0097 normalized reward, 95% interval [+0.0034, +0.0160], half-width 0.0063, 18 of 18 seeds nonzero.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/primary-analysis.json#/subset/state_shapley_whittle-shapley_whittle",
+    "results/primary-validation.json#/recomputed",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "18",
+    "+0.0097",
+    "+0.0034",
+    "+0.0160",
+    "0.0063",
+    "18 of 18"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The half-width is above the pre-registered precision floor of 0.005, so the sealed rule returns inconclusive.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/primary-analysis.json#/subset/state_shapley_whittle-shapley_whittle/verdict",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.005"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The first mechanism check replayed replicate 0 only and flagged Max (4 of 6 never-diverged cells with a nonzero difference) and Probability (11 of 14); a recheck over all 4 replicates found that every one of those 15 cells diverges on a later replicate.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/primary-analysis.json#/max/mechanism",
+    "results/primary-analysis.json#/probability/mechanism",
+    "results/amendment-1/summary.json#/rewards/max/of_those_diverged_on_a_later_replicate",
+    "results/amendment-1/summary.json#/rewards/probability/of_those_diverged_on_a_later_replicate",
+    "AMENDMENT-1.md"
+   ],
+   "display_values": [
+    "4 of 6",
+    "11 of 14",
+    "4",
+    "15"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Negative control: on the Linear reward the difference is 0.0000 on 18 of 18 seeds and 0 of 90 cells diverged.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/primary-analysis.json#/linear/state_shapley_whittle-shapley_whittle",
+    "results/primary-analysis.json#/linear/mechanism"
+   ],
+   "display_values": [
+    "0.0000",
+    "18 of 18",
+    "0 of 90"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Shapley-Whittle minus Linear-Whittle: Subset +0.0471 [+0.0268, +0.0675], Max +0.0254 [+0.0165, +0.0342], Probability +0.0121 [+0.0067, +0.0176]; all above 0, each inconclusive by half-width.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/primary-analysis.json#/subset/shapley_whittle-linear_whittle",
+    "results/primary-analysis.json#/max/shapley_whittle-linear_whittle",
+    "results/primary-analysis.json#/probability/shapley_whittle-linear_whittle"
+   ],
+   "display_values": [
+    "+0.0471",
+    "+0.0268",
+    "+0.0675",
+    "+0.0254",
+    "+0.0165",
+    "+0.0342",
+    "+0.0121",
+    "+0.0067",
+    "+0.0176"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Probability, state-conditioned minus pessimistic: -0.0070 [-0.0108, -0.0031]; Max: -0.0113 [-0.0171, -0.0055].",
+   "label": "clean rerun",
+   "evidence": [
+    "results/primary-analysis.json#/probability/state_shapley_whittle-shapley_whittle",
+    "results/primary-analysis.json#/max/state_shapley_whittle-shapley_whittle"
+   ],
+   "display_values": [
+    "-0.0070",
+    "-0.0108",
+    "-0.0031",
+    "-0.0113",
+    "-0.0171",
+    "-0.0055"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Subset means: pessimistic Shapley-Whittle 1.4082, state-conditioned 1.4179, Linear-Whittle 1.3611, Random 1.0.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/primary-analysis.json#/subset/means"
+   ],
+   "display_values": [
+    "1.4082",
+    "1.4179",
+    "1.3611",
+    "1.0"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A separately written validator passed 53 of 53 checks and rejected 9 of 9 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/primary-validation.json#/checks",
+    "results/primary-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "53 of 53",
+    "9 of 9"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun reproduced 4320 of 4320 values with a maximum relative difference of 0.0.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/values_compared",
+    "results/rerun.json#/max_rel_diff"
+   ],
+   "display_values": [
+    "4320 of 4320",
+    "0.0"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Setting: N = 10 arms, K = 5, gamma 0.9, T = 50, q = 0.25, 18 seeds by 5 initial states, 90 cells per reward.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md",
+    "results/freeze.json"
+   ],
+   "display_values": [
+    "10",
+    "5",
+    "0.9",
+    "50",
+    "0.25",
+    "18",
+    "5",
+    "90"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Over all 4 replicates, 0 never-diverged cells have a nonzero difference on Linear (90 cells), Max (2) and Probability (3), so the mechanism check passes and the sealed verdicts stand.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/amendment-1/summary.json#/rewards/linear",
+    "results/amendment-1/summary.json#/rewards/max",
+    "results/amendment-1/summary.json#/rewards/probability",
+    "AMENDMENT-1.md"
+   ],
+   "display_values": [
+    "4",
+    "0",
+    "90",
+    "2",
+    "3"
+   ]
+  }
+ ]
+}

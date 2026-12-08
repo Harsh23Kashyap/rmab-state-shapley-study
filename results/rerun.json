@@ -1,0 +1,45 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked venv (environment/.venv from uv.lock, no rebuild); PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONPYCACHEPREFIX set to an empty directory so no existing bytecode is read; fresh output directory",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONPYCACHEPREFIX=/tmp/s232-nopyc-empty PYTHONHASHSEED=0 ./environment/.venv/bin/python3 -B ./scripts/run_primary.py ./results/rerun-1"
+ ],
+ "started": "2026-12-05T16:05:56Z",
+ "finished": "2026-12-05T16:15:19Z",
+ "compared": [
+  "results/rerun-1/linear.jsonl[*].seed",
+  "results/rerun-1/linear.jsonl[*].init",
+  "results/rerun-1/linear.jsonl[*].discounted.*",
+  "results/rerun-1/linear.jsonl[*].normalized.*",
+  "results/rerun-1/linear.jsonl[*].first_divergence",
+  "results/rerun-1/max.jsonl[*].seed",
+  "results/rerun-1/max.jsonl[*].init",
+  "results/rerun-1/max.jsonl[*].discounted.*",
+  "results/rerun-1/max.jsonl[*].normalized.*",
+  "results/rerun-1/max.jsonl[*].first_divergence",
+  "results/rerun-1/probability.jsonl[*].seed",
+  "results/rerun-1/probability.jsonl[*].init",
+  "results/rerun-1/probability.jsonl[*].discounted.*",
+  "results/rerun-1/probability.jsonl[*].normalized.*",
+  "results/rerun-1/probability.jsonl[*].first_divergence",
+  "results/rerun-1/subset.jsonl[*].seed",
+  "results/rerun-1/subset.jsonl[*].init",
+  "results/rerun-1/subset.jsonl[*].discounted.*",
+  "results/rerun-1/subset.jsonl[*].normalized.*",
+  "results/rerun-1/subset.jsonl[*].first_divergence"
+ ],
+ "excluded_fields": [
+  "timings (progress.jsonl seconds, receipt seconds)",
+  "receipt cmd paths"
+ ],
+ "tolerances": {
+  "discounted.*": "1e-9 relative (PROTOCOL.md Rerun tolerance)",
+  "normalized.*": "1e-9 relative",
+  "seed, init, order, first_divergence": "exact"
+ },
+ "values_compared": 4320,
+ "max_rel_diff": 0.0,
+ "matched": true,
+ "differences": [],
+ "n_differences": 0
+}

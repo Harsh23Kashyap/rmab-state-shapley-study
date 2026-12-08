@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Global rewards in restless bandits: does the Shapley value need the current state?</title>
+  <meta name="description" content="A reproduction of Shapley-Whittle on synthetic restless bandits and a test of computing its Shapley value at the current joint state.">
+  <script type="module" crossorigin src="/rmab-state-shapley-study/assets/main-FY-a7kaM.js"></script>
+  <link rel="stylesheet" crossorigin href="/rmab-state-shapley-study/assets/main-D1VIj_J0.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Restless bandits with a global reward</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="lead" aria-labelledby="title">
+        <div class="lead-text">
+          <h1 id="title">Does the Shapley value need the current state?</h1>
+          <p class="question">Raman, Shi and Fang score each arm of a restless bandit by its Shapley value, computed at a fixed pessimistic setting (their Equation 2). We asked whether computing it at the arms' current joint state changes the reward the Shapley-Whittle policy collects.</p>
+          <h2>What the paper showed</h2>
+          <p>On synthetic two-state arms, the paper's Figure 1 puts Shapley-Whittle ahead of Linear-Whittle, Vanilla Whittle and Greedy on the non-linear Max and Subset rewards, and the index policies close together on the additive Linear reward.</p>
+          <h2>Subset reward, 18 seeds: state-conditioned against pessimistic</h2>
+          <p class="claim" data-claim="C1"></p>
+          <p class="claim" data-claim="C2"></p>
+          <h2>Mechanism check, Max and Probability rewards: first failure and recheck</h2>
+          <p class="verdict"><span class="tag">Explained by the recheck</span> <span data-claim="C3"></span></p>
+          <p class="claim" data-claim="C11"></p>
+          <h2>Linear reward, 18 seeds: negative control</h2>
+          <p class="claim" data-claim="C4"></p>
+          <p><a class="action" href="#inspector" id="open-inspector">Open the saved cells</a></p>
+        </div>
+        <aside class="saved-card notch" aria-labelledby="saved-title">
+          <h2 id="saved-title">Saved case, Subset reward</h2>
+          <p class="muted" id="saved-where"></p>
+          <dl class="pair-list" id="saved-values"></dl>
+          <p class="muted small">One cell is one seed and one initial state, scored as discounted reward divided by the Random policy's.</p>
+        </aside>
+      </section>
+
+      <section id="inspector" class="inspector" aria-labelledby="inspector-title" tabindex="-1">
+        <h2 id="inspector-title">Cell inspector: four rewards, 18 seeds by 5 initial states</h2>
+        <p class="muted">Each crate is one cell, shaded by state-conditioned minus pessimistic Shapley-Whittle. Green is above 0, clay below 0. A struck crate is one where the two policies never chose a different set of arms in the replay of replicate 0 (the first of the 4 replicates averaged per cell).</p>
+        <div class="reward-tabs" role="group" aria-label="Reward">
+          <button type="button" data-reward="subset" aria-pressed="true">Subset</button>
+          <button type="button" data-reward="max" aria-pressed="false">Max</button>
+          <button type="button" data-reward="probability" aria-pressed="false">Probability</button>
+          <button type="button" data-reward="linear" aria-pressed="false">Linear</button>
+        </div>
+        <div class="bench">
+          <figure class="grid-figure">
+            <div class="scroll-region" role="region" aria-label="Crate grid, scrollable" tabindex="0">
+              <div id="grid" class="crate-grid"></div>
+            </div>
+            <figcaption id="grid-caption" class="muted small"></figcaption>
+            <div class="playback">
+              <button type="button" id="play">Walk the seeds</button>
+              <button type="button" id="pause">Pause</button>
+              <span id="playstate" class="muted small" aria-live="polite">paused</span>
+            </div>
+          </figure>
+          <div class="evidence notch" aria-labelledby="case-title">
+            <h3 id="case-title"></h3>
+            <dl class="pair-list" id="case-values"></dl>
+            <p id="case-divergence" class="small"></p>
+            <div class="compare">
+              <label for="cmp-a">Compare</label>
+              <select id="cmp-a"></select>
+              <label for="cmp-b">against</label>
+              <select id="cmp-b"></select>
+            </div>
+            <p id="compare-result" aria-live="polite"></p>
+            <button type="button" id="export" class="primary">Export case card</button>
+            <p class="muted small">The card carries the data hash and claim ids. Check it with <code>python3 website/tools/check_export.py case-card.json</code>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details>
+          <summary>The paper: what it set out to do and how</summary>
+          <p>In a restless bandit each arm is a small Markov chain that moves whether or not it is pulled. A planner pulls a fixed number of arms each step. The classic Whittle index scores arms one by one, which is right only when the reward adds up across arms. The paper's motivating case is food rescue: a trip is matched only by a volunteer who is both engaged and notified, so the value of notifying several volunteers does not add up arm by arm.</p>
+          <p>The paper defines rewards that depend on the whole set of pulled arms and are monotone and submodular. Linear-Whittle scores an arm by its reward alone. Shapley-Whittle scores it by its Shapley value: its average marginal contribution over coalitions of other arms, set at the pessimistic state of the other arms. It also gives adaptive variants (Iterative and MCTS) and a proprietary food rescue table, which we did not attempt.</p>
+        </details>
+        <details>
+          <summary>Reproduction: the paper's ordering on our runs</summary>
+          <p class="claim" data-claim="C10"></p>
+          <p class="claim" data-claim="C5"></p>
+          <p class="claim" data-claim="C7"></p>
+          <p>On this cohort Vanilla Whittle sits below Linear-Whittle and Shapley-Whittle on Max and Probability, as in the paper. On our smaller development slice it had sat above both; that discrepancy was not resolved.</p>
+        </details>
+        <details>
+          <summary>Extension: state-conditioned against pessimistic, Max and Probability rewards</summary>
+          <p>The extension changes one thing: each arm's Shapley value is computed at the arms' current joint state instead of the pessimistic one. Everything else, including seeds and random numbers, is shared with the pessimistic run.</p>
+          <p class="claim" data-claim="C6"></p>
+        </details>
+        <details>
+          <summary>What failed first: the mechanism check on Max and Probability, and its recheck</summary>
+          <p>The sealed protocol predicted that a cell where the two Shapley policies never choose different arm sets has zero reward difference. It held on Linear and could not be tested on Subset, where every cell diverged.</p>
+          <p class="claim" data-claim="C3"></p>
+          <p>The recheck (AMENDMENT-1) replayed all 4 replicates of every cell with the run's own policy construction. The stored divergence step covers replicate 0 only, which is why the crate grid still strikes some cells that diverge later.</p>
+          <p class="claim" data-claim="C11"></p>
+        </details>
+        <details>
+          <summary>Methods and limits</summary>
+          <ul>
+            <li>A separate numpy implementation written from the paper text. The authors' released code has no license, so it was read and not copied.</li>
+            <li>Shapley values are exact, over every coalition of the other arms. We read the printed normaliser in Equation 2 as a typo and renormalised the weights to sum to 1.</li>
+            <li>The value of q for Figure 1 is taken from the released code's default; the paper text does not state it.</li>
+            <li>One design choice, index policies only, synthetic instances at one size. Nothing here covers the Iterative or MCTS variants or the food rescue data.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Evidence and checks</summary>
+          <p class="claim" data-claim="C8"></p>
+          <p class="claim" data-claim="C9"></p>
+          <p>Every claim on this page is rendered from the study's claims file. Cell scores in the inspector come from the validated cell files, rounded for display, and a build check compares each one back. This study shows no model-generated or scraped text, so nothing needed redaction.</p>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Raman, Shi and Fang, "Global Rewards in Restless Multi-Armed Bandits", NeurIPS 2024, <a href="https://arxiv.org/abs/2406.00738">arXiv 2406.00738</a>.</li>
+            <li>Design review uses the unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+            <li>Fonts are the reader's system fonts; no font files are bundled.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Global Rewards in Restless Multi-Armed Bandits"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/rmab-state-shapley-study">Source and supplied research evidence</a></p></body>
+</html>

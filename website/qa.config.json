@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["global-rewards-shapley-prefs"],
+  "steps": [
+    {"name": "choose Max reward", "actions": [{"click": "[data-reward=max]"}], "expect": [{"text": ["#case-title", "Max reward"]}, {"text": ["#grid-caption", "Max reward"]}]},
+    {"name": "select a crate", "actions": [{"click": ".crate[data-seed='1003'][data-init='2']"}], "expect": [{"text": ["#case-title", "seed 1003, initial state 2"]}]},
+    {"name": "compare two policies", "actions": [{"select": ["#cmp-a", "linear_whittle"]}, {"select": ["#cmp-b", "random"]}], "expect": [{"text": ["#compare-result", "Linear-Whittle minus Random"]}]},
+    {"name": "open methods", "actions": [{"click": "details:nth-of-type(5) summary"}], "expect": [{"visible": "details:nth-of-type(5) li"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

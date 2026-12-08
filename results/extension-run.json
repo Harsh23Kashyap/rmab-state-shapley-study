@@ -1,0 +1,16 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- uv run --project ./environment python ./scripts/run_primary.py ./results/primary",
+ "started": "2026-12-05T15:51:59Z",
+ "finished": "2026-12-05T16:04:03Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/primary/linear.jsonl",
+  "results/primary/max.jsonl",
+  "results/primary/probability.jsonl",
+  "results/primary/subset.jsonl",
+  "results/primary/progress.jsonl",
+  "results/primary-analysis.json"
+ ],
+ "receipts": 4
+}
