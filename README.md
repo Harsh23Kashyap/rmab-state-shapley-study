@@ -1,5 +1,7 @@
 # State-conditioned Shapley values in Shapley-Whittle
 
+[Open the interactive study](https://harsh23kashyap.github.io/rmab-state-shapley-study/)
+
 A small, pre-registered study of one design choice in "Global Rewards in Restless Multi-Armed Bandits" (Raman, Shi and Fang, NeurIPS 2024, arXiv 2406.00738), with a numpy reimplementation, a separately written validator, a clean rerun and a static website.
 
 ## Question

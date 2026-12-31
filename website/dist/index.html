@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <title>Global rewards in restless bandits: does the Shapley value need the current state?</title>
   <meta name="description" content="A reproduction of Shapley-Whittle on synthetic restless bandits and a test of computing its Shapley value at the current joint state.">
   <script type="module" crossorigin src="/rmab-state-shapley-study/assets/main-FY-a7kaM.js"></script>
@@ -14,16 +13,17 @@
   <header class="masthead">
     <p class="kicker">Restless bandits with a global reward</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
-      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <p>Couldn’t load the saved results. Check your connection and try again.</p>
       <button id="retry" type="button">Retry</button>
     </div>
     <div id="app" hidden>
       <section class="lead" aria-labelledby="title">
         <div class="lead-text">
-          <h1 id="title">Does the Shapley value need the current state?</h1>
+          <h1 id="title">Does knowing the current state improve Shapley-based scheduling?</h1>
+      <p><strong>The state-aware method scored slightly higher on subset rewards. The estimate missed the study’s precision requirement, so the result is inconclusive.</strong></p>
           <p class="question">Raman, Shi and Fang score each arm of a restless bandit by its Shapley value, computed at a fixed pessimistic setting (their Equation 2). We asked whether computing it at the arms' current joint state changes the reward the Shapley-Whittle policy collects.</p>
           <h2>What the paper showed</h2>
           <p>On synthetic two-state arms, the paper's Figure 1 puts Shapley-Whittle ahead of Linear-Whittle, Vanilla Whittle and Greedy on the non-linear Max and Subset rewards, and the index policies close together on the additive Linear reward.</p>
@@ -138,5 +138,5 @@
     <p>Built by Harsh Kashyap.</p>
     <p>An independent study of "Global Rewards in Restless Multi-Armed Bandits"; not affiliated with or endorsed by its authors.</p>
   </footer>
-<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/rmab-state-shapley-study">Source and supplied research evidence</a></p></body>
+</body>
 </html>
