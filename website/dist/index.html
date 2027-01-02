@@ -7,6 +7,7 @@
   <meta name="description" content="A reproduction of Shapley-Whittle on synthetic restless bandits and a test of computing its Shapley value at the current joint state.">
   <script type="module" crossorigin src="./assets/main-c4bgc4jN.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/main-CN8p8MnK.css">
+<style>.opening-jump{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:0.2em}</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -23,6 +24,7 @@
       <section class="lead" aria-labelledby="title">
         <div class="lead-text">
           <h1 id="title">Does the current state improve Shapley-based scheduling?</h1>
+          <p><a class="action opening-jump" href="#inspector" id="open-inspector">Open the saved cells</a></p>
       <p><strong>The state-aware method scored slightly higher on subset rewards. The estimate missed the study’s precision requirement, so the result is inconclusive.</strong></p>
           <p class="question">Raman, Shi and Fang score each arm of a restless bandit by its Shapley value, computed at a fixed pessimistic setting (their Equation 2). We asked whether computing it at the arms' current joint state changes the reward the Shapley-Whittle policy collects.</p>
           <h2>What the paper showed</h2>
@@ -35,7 +37,6 @@
           <p class="claim" data-claim="C11"></p>
           <h2>Linear reward, 18 seeds: negative control</h2>
           <p class="claim" data-claim="C4"></p>
-          <p><a class="action" href="#inspector" id="open-inspector">Open the saved cells</a></p>
         </div>
         <aside class="saved-card notch" aria-labelledby="saved-title">
           <h2 id="saved-title">Saved case, Subset reward</h2>
